@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Free Maker",
-      "body": "Type the line, pick one of five voices, and download the take. The page does not count generations, and it does not hold a file after you leave."
+      "body": "Type the line, pick one of five styles, and download the take. The page does not count generations, and it does not hold a file after you leave. Generate the tag, Download MP3, and Download WAV stay available without an account."
     },
     {
       "id": "free-use",
@@ -32,18 +32,18 @@
         },
         {
           "title": "Your device does the work",
-          "body": "The voice is rendered in the browser. A slow phone still runs the job; it is not turned away."
+          "body": "Kokoro-82M renders the line in the browser, then Web Audio applies the style. A slow phone still runs the job; it is not turned away. The first model load shows its own progress."
         },
         {
           "title": "Commercial use of your line",
-          "body": "You may use the recording of your own line on beats you sell. The voice styles are not a license to imitate a named person."
+          "body": "You may use the recording of your own line on beats you sell. The five styles are not a license to imitate a named person."
         }
       ]
     },
     {
       "id": "not-a-plan",
       "title": "Nothing to upgrade",
-      "body": "This trial has nothing to buy, no credit pack, and no queue you can skip. If a result sounds wrong, write through the form on the [contact page](/contact/) and include the line you typed plus the voice you picked.",
+      "body": "This trial has nothing to buy, no credit pack, and no queue you can skip. If a result sounds wrong, write through the form on the [contact page](/contact/) and include the line you typed plus the style you picked.",
       "items": [
         {
           "title": "Same tool, free start",
@@ -59,19 +59,19 @@
   "faq": [
     {
       "question": "Is the free maker a demo that watermarks the file?",
-      "answer": "No. The download is the rendered take, MP3 and WAV, with no watermark and no account gate. The trial simply does not sell a larger studio."
+      "answer": "No. Download MP3 and Download WAV are the rendered take, with no watermark and no account gate. The trial simply does not sell a larger studio."
     },
     {
       "question": "Will I be asked to pay after a few tags?",
-      "answer": "No. This version has no meter and no checkout. You can generate again without buying credits."
+      "answer": "No. This version has no meter and no checkout. You can press Generate the tag again without buying credits."
     },
     {
       "question": "Who do I write if a download fails?",
-      "answer": "Use the form on the contact page. Include the line you typed, the voice you picked, and the browser you were in, so the note can be checked."
+      "answer": "Use the form on the contact page. Include the line you typed, the style you picked, and the browser you were in, so the note can be checked."
     },
     {
       "question": "Does free include a custom voice from my recording?",
-      "answer": "No. Free covers the five built-in voices and your typed line. Uploading a voice to copy is outside this trial."
+      "answer": "No. Free covers the five built-in styles and your typed line. Uploading a voice to copy is outside this trial."
     }
   ],
   "schema": {

@@ -61,7 +61,7 @@
     {
       "id": "neighbors",
       "title": "Tag, drop, and sample",
-      "body": "Three short audio ideas get mixed up in beat-selling talk. They can share a file, and they still do different work. [Wikipedia](https://en.wikipedia.org/wiki/Producer_tag) describes the tag as a sound mark on a recording.",
+      "body": "Three short audio ideas get mixed up in beat-selling talk. They can share a file, and they still do different work. Wikipedia describes the tag as a sound mark on a recording.",
       "table": {
         "caption": "Three short sounds people mix up",
         "columns": [
@@ -116,7 +116,7 @@
     {
       "id": "on-a-beat",
       "title": "Where it sits in a beat",
-      "body": "On beats sold online, the tag is how a buyer remembers the maker after the preview ends. Placement still belongs to the session, which the [how-to](/how-to-make-a-producer-tag/) covers step by step.",
+      "body": "On beats sold online, the tag is how a buyer remembers the maker after the preview ends. Placement still belongs to the session, which the how-to covers step by step.",
       "items": [
         {
           "title": "Intro or hook",
@@ -128,7 +128,7 @@
         },
         {
           "title": "Same voice, many beats",
-          "body": "Changing the voice every week makes buyers relearn you. Pick one and keep it until the catalog is recognizable."
+          "body": "Changing the style every week makes buyers relearn you. Pick one of the five and keep it until the catalog is recognizable."
         }
       ]
     }
@@ -152,7 +152,7 @@
     },
     {
       "question": "What does this site make, then?",
-      "answer": "It speaks an English line you type and gives you the audio file. It does not name you, tag a video, or imitate a real producer. Start on the [home page](/)."
+      "answer": "It speaks an English line you type, in one of five styles, and gives you MP3 and WAV of that render. It does not name you, tag a video, or imitate a real producer. Start on the home page."
     }
   ],
   "schema": {

@@ -70,6 +70,8 @@ const primary = {
   freeLine: "Free in your browser. No sign-in. WAV and MP3.",
   stylesHint: "Five styles. Pick one, then generate.",
   backToTool: "Generate a tag",
+  whatIs: "What a tag is",
+  contact: "Contact",
   navGuides: "Guides",
   footerCredit: "Built with ShipSite",
   faqTitle: "Questions",

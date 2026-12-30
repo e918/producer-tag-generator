@@ -14,45 +14,45 @@
     {
       "id": "voices",
       "title": "Voice styles",
-      "body": "A voice tag works as a short utterance, not a verse. Producer Tag Generator uses 5 fixed styles, so the words stay put and only the delivery changes.",
+      "body": "A voice tag works as a short utterance, not a verse. Producer Tag Generator uses 5 fixed styles, spoken by Kokoro-82M in the browser, so the words stay put and only the delivery changes.",
       "items": [
         {
           "title": "Consonants over softness",
-          "body": "Keep the style where the name still cuts through a drum loop on a phone speaker. If the stamp disappears there, try another style."
+          "body": "Deep Male, Whisper Female, High Female, Robot, and Stutter each keep the name readable on a phone speaker. If the stamp disappears there, try another style."
         },
         {
           "title": "One delivery",
-          "body": "Each take is a single delivery of the whole line. The styles do not change character in the middle of the phrase."
+          "body": "Each take is a single delivery of the whole line. The styles do not change character in the middle of the phrase, and none of them copies a recording you upload."
         },
         {
           "title": "If the term is new",
-          "body": "Read [what a producer tag is](/what-is-a-producer-tag/) before you commit to a spoken credit. Then come back and pick a style."
+          "body": "Read what a producer tag is before you commit to a spoken credit. Then come back and pick a style."
         }
       ]
     },
     {
       "id": "effects",
       "title": "Space and timing",
-      "body": "Reverb is a mix choice after you have the file, not a second voice. It puts the tag in a room so the name does not sit dry on the drums.",
+      "body": "Each style already prints its own delay and reverb into the file, timed at 140 BPM. Extra room is a mix choice after you have the download, not a second voice.",
       "steps": [
         {
           "title": "Generate the take first",
-          "body": "Get the spoken file from the [tag maker](/producer-tag-maker/) before you add space. The style is already in that file."
+          "body": "Get the spoken file from the tag maker before you add more space. The style's delay, reverb, and optional kick or siren are already in that render."
         },
         {
           "title": "Match the room to the beat",
-          "body": "On a dry beat, add a little room in the session. On a wet beat, leave the take dry so the name stays sharp."
+          "body": "On a dry beat, add a little room in the session. On a wet beat, leave the take as it is so the name stays sharp."
         },
         {
           "title": "Place it at 140 BPM",
-          "body": "On a beat at 140 BPM, start the tag on a downbeat and end the tail before the next vocal. A fuller walkthrough is in [how to make a producer tag](/how-to-make-a-producer-tag/)."
+          "body": "On a beat at 140 BPM, start the tag on a downbeat and end the tail before the next vocal. A fuller walkthrough is in how to make a producer tag."
         }
       ]
     },
     {
       "id": "make-one",
       "title": "Generate the take",
-      "body": "Open the maker and generate once the delivery is chosen."
+      "body": "Open the maker, pick one of the five styles, and press Generate the tag once the delivery is chosen."
     }
   ],
   "schema": {
@@ -71,5 +71,19 @@
       "url": "https://site.example/"
     },
     "mainEntityOfPage": "https://site.example/methodology/"
-  }
+  },
+  "faq": [
+    {
+      "question": "Are the five styles a cloned voice?",
+      "answer": "No. They are fixed Kokoro-82M deliveries: Deep Male, Whisper Female, High Female, Robot, and Stutter. The page will not copy a person from a recording."
+    },
+    {
+      "question": "Is the reverb already in the download?",
+      "answer": "Yes. Each style prints its own delay and reverb into the MP3 and WAV. You can still add more space in your session after the file lands."
+    },
+    {
+      "question": "Why does the method mention 140 BPM?",
+      "answer": "The style delays are counted in beats at 140 BPM, about 429 milliseconds per beat. Placement on a different tempo is still your session's job."
+    }
+  ]
 }

@@ -65,19 +65,19 @@
     {
       "id": "generator",
       "title": "Generate the spoken line",
-      "body": "When you do not want to record, a generator speaks a written line and gives you a file to place. It does not pick the bar, and it does not clear a sample you did not make.",
+      "body": "When you do not want to record, this site speaks a written line and gives you MP3 and WAV of that render. It does not pick the bar, and it does not clear a sample you did not make.",
       "steps": [
         {
           "title": "Type the line",
-          "body": "On Producer Tag Generator the line is your artist name or custom text of at most 50 characters. Longer copy belongs in the song, not the tag."
+          "body": "The line is your artist name in one of four patterns, or Custom line of at most 50 characters. Longer copy belongs in the song, not the tag."
         },
         {
-          "title": "Pick one voice",
-          "body": "Five named English voices are the whole set, spoken by Kokoro-82M in the browser. None of them is a copy of a real producer, and the page will not clone a voice from a file."
+          "title": "Pick one style",
+          "body": "Five named English styles are the whole set: Deep Male, Whisper Female, High Female, Robot, and Stutter, spoken by Kokoro-82M in the browser. None of them copies a real producer."
         },
         {
           "title": "Listen, then download",
-          "body": "Play the take on the page. Keep the MP3 for a quick send and the WAV for the session. Both are that same render."
+          "body": "Play the take on the page. Download MP3 for a quick send and Download WAV for the session. Both come from that same render."
         },
         {
           "title": "Place it yourself",
@@ -192,7 +192,7 @@
     {
       "id": "close",
       "title": "Generate the line, then place it",
-      "body": "When the line is written, the spoken file is one step on the [home tool](/). Placement stays in your session."
+      "body": "When the line is written, the spoken file is one step on the home tool. Placement stays in your session."
     }
   ],
   "faq": [
@@ -206,11 +206,11 @@
     },
     {
       "question": "Can I put a generated tag on beats I sell?",
-      "answer": "You can use the recording of your own line on beats you sell. That is not a license to imitate a named person, and it is not a clearance for a sample you did not make. The [terms](/terms/) state the boundary."
+      "answer": "You can use the recording of your own line on beats you sell. That is not a license to imitate a named person, and it is not a clearance for a sample you did not make. The terms state the boundary."
     },
     {
       "question": "What if the generated voice sounds flat?",
-      "answer": "Pick another of the five voices and shorten the line. Space, level, and the bar you choose are still your mix. The generator does not add a beat or a finished radio drop."
+      "answer": "Pick another of the five styles and shorten the line. Space, level, and the bar you choose are still your mix. The generator does not add a beat or a finished radio drop."
     },
     {
       "question": "Do I need a studio microphone?",

@@ -25,7 +25,7 @@ const FORM_KEYS: { id: LineFormId; key: keyof UiStrings }[] = [
 
 const SAMPLE = { name: "Leo", lineForm: "on-the-beat" as LineFormId, styleId: "deep-male" as StyleId };
 
-export function ProducerTagTool({ strings }: { strings: UiStrings }) {
+export function ProducerTagTool({ strings, showSample = true }: { strings: UiStrings; showSample?: boolean }) {
   const baseId = useId();
   const [name, setName] = useState("");
   const [lineForm, setLineForm] = useState<LineFormId>("on-the-beat");
@@ -167,7 +167,8 @@ export function ProducerTagTool({ strings }: { strings: UiStrings }) {
           void generate();
         }}
       >
-        <div className="tag-field">
+        <div className="tag-row">
+        <div className="tag-field tag-name">
           <label htmlFor={`${baseId}-name`}>{strings.nameLabel}</label>
           <input
             id={`${baseId}-name`}
@@ -180,9 +181,9 @@ export function ProducerTagTool({ strings }: { strings: UiStrings }) {
             placeholder="Leo"
             onChange={(event) => setName(event.target.value)}
           />
-          <p className="tag-hint">{strings.nameHint}</p>
         </div>
 
+        <div className="tag-pair">
         <div className="tag-field">
           <label htmlFor={`${baseId}-line`}>{strings.lineFormLabel}</label>
           <select
@@ -199,17 +200,28 @@ export function ProducerTagTool({ strings }: { strings: UiStrings }) {
           </select>
         </div>
 
-        <div className="tag-field">
-          <label htmlFor={`${baseId}-custom`}>{strings.customLabel}</label>
+        {lineForm === "custom" ? (
+          <div className="tag-field">
+            <label htmlFor={`${baseId}-custom`}>{strings.customLabel}</label>
+            <input
+              id={`${baseId}-custom`}
+              ref={customRef}
+              data-tool-input="custom"
+              value={customLine}
+              onChange={(event) => setCustomLine(event.target.value)}
+            />
+            <p className="tag-hint">{strings.customHint}</p>
+          </div>
+        ) : (
           <input
             id={`${baseId}-custom`}
             ref={customRef}
             data-tool-input="custom"
             value={customLine}
+            hidden
             onChange={(event) => setCustomLine(event.target.value)}
           />
-          <p className="tag-hint">{strings.customHint}</p>
-        </div>
+        )}
 
         <div className="tag-field">
           <label htmlFor={`${baseId}-style`}>{strings.styleLabel}</label>
@@ -225,10 +237,11 @@ export function ProducerTagTool({ strings }: { strings: UiStrings }) {
               </option>
             ))}
           </select>
-          <p className="tag-hint">{strings.stylesHint}</p>
+        </div>
+        </div>
         </div>
 
-        <div className="tag-more">
+        <div className="tag-more" hidden={!more}>
           <button type="button" className="tag-quiet" aria-expanded={more} onClick={() => setMore((open) => !open)}>
             {more ? strings.lessOptions : strings.moreOptions}
           </button>
@@ -258,7 +271,7 @@ export function ProducerTagTool({ strings }: { strings: UiStrings }) {
         >
           {buttonLabel}
         </button>
-        <p className="tag-fine">{strings.freeLine}</p>
+
 
         {working ? (
           <div className="tag-wait" role="status" aria-live="polite">
@@ -325,16 +338,6 @@ export function ProducerTagTool({ strings }: { strings: UiStrings }) {
         </div>
       ) : null}
 
-      <aside className="tag-sample" data-shipsite-sample="leo-deep-male">
-        <p>{strings.sampleTitle}</p>
-        <p className="tag-hint">{strings.sampleNote}</p>
-        <div className="tag-sample-actions">
-          <button type="button" className="tag-quiet" data-tool-action="sample" onClick={useSample}>{strings.sampleUse}</button>
-          {sampleOn && beforeSample ? (
-            <button type="button" className="tag-quiet" onClick={undoSample}>{strings.sampleUndo}</button>
-          ) : null}
-        </div>
-      </aside>
     </section>
   );
 }

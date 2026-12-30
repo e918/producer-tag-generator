@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Tag Maker",
-      "body": "The line is already aimed at a beat drop: a short English phrase a listener can catch in the first bars. Choose one of the five voices and keep the take that fits the beat."
+      "body": "The line is already aimed at a beat drop: a short English phrase a listener can catch in the first bars. Choose one of the five styles and keep the take that fits the beat."
     },
     {
       "id": "maker-angle",
@@ -28,26 +28,26 @@
       "items": [
         {
           "title": "Say the name once",
-          "body": "A name, or a name plus one short phrase, is enough for the first bars. Extra words get cut by the character limit on the line."
+          "body": "A name, or a name plus one short phrase, is enough for the first bars. Custom line stops at 50 characters, including spaces."
         },
         {
           "title": "Leave room in the mix",
-          "body": "The file is dry speech plus the chosen voice. You still place it, and you still set its level against the drums."
+          "body": "The download is the styled voice, not a finished radio drop. You still place it, and you still set its level against the drums."
         },
         {
           "title": "Same files as the home tool",
-          "body": "You leave with the rendered MP3 and WAV of that take. The [home tool](/) is the same generator if you want a plain start."
+          "body": "You leave with the rendered MP3 and WAV of that take. The home tool is the same generator if you want a plain start."
         }
       ]
     },
     {
       "id": "after-the-drop",
       "title": "After the file lands",
-      "body": "Drop the WAV into the session and audition it against the drums before you bounce a preview. The [placement guide](/how-to-make-a-producer-tag/) walks the bar choices this page does not.",
+      "body": "Drop the WAV into the session and audition it against the drums before you bounce a preview. The placement guide walks the bar choices this page does not.",
       "steps": [
         {
           "title": "Import the WAV",
-          "body": "Put the WAV on its own track so you can move it without touching the beat."
+          "body": "Put the WAV on its own track so you can move it without touching the beat. Keep the MP3 for a quick send."
         },
         {
           "title": "Audition the first bars",
@@ -55,7 +55,7 @@
         },
         {
           "title": "Keep one take",
-          "body": "If the voice fights the beat, generate again on this page rather than stacking two tags."
+          "body": "If the voice fights the beat, press Generate the tag again rather than stacking two tags."
         }
       ]
     }
@@ -75,7 +75,7 @@
     },
     {
       "question": "Can I add echo after I download?",
-      "answer": "Yes. The file is dry speech. Delay, level, and the bar you choose are mix decisions, covered in the how-to, not baked into the download."
+      "answer": "Yes. Delay, level, and the bar you choose are mix decisions, covered in the how-to. The page's own delay and reverb already sit inside the style you picked."
     }
   ],
   "schema": {

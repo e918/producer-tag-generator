@@ -1,35 +1,33 @@
 "use client";
 
-import { useState } from "react";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { AccountArea } from "@/components/AccountArea";
+import { Footer, Header } from "@/components/Layout";
 
 export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const strings = uiStringsFor(config.language);
   const pathname = usePathname();
   const path = currentPath || pathname || "/";
-  const [open, setOpen] = useState(false);
   const links = config.nav ?? [];
   return (
-    <header className="site-header">
-      <a className="brand" href="/">
-        {config.brandLogo ? <img src={config.brandLogo} alt="" width={32} height={32} /> : null}
-        <span>{config.brandName}</span>
-      </a>
-      <button type="button" className="menu-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((value) => !value)}>
-        {open ? strings.menuClose : strings.menuOpen}
-      </button>
-      <nav id="site-nav" className={open ? "site-nav is-open" : "site-nav"} aria-label="Primary">
-        {links.map((link) => (
-          <a key={link.href} href={link.href} aria-current={path === link.href ? "page" : undefined} onClick={() => setOpen(false)}>
-            {link.label}
-          </a>
-        ))}
-        <AccountArea />
-      </nav>
-    </header>
+    <Header
+      className="site-header"
+      menuLabel={strings.menuOpen}
+      brand={(
+        <a className="brand" href="/" aria-label={config.brandName}>
+          {config.brandLogo ? <img src={config.brandLogo} alt="" width={32} height={32} /> : null}
+          <span>{config.brandName}</span>
+        </a>
+      )}
+      links={links.map((link) => (
+        <a key={link.href} href={link.href} aria-current={path === link.href ? "page" : undefined}>
+          {link.label}
+        </a>
+      ))}
+      actions={<AccountArea />}
+    />
   );
 }
 
@@ -37,19 +35,23 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
   const strings = uiStringsFor(config.language);
   const groups = config.footerGroups ?? [];
   return (
-    <footer className="site-footer">
+    <Footer
+      className="site-footer"
+      smallprint={(
+        <>
+          {config.footerNote ? <p className="footer-note">{config.footerNote}</p> : null}
+          <p className="footer-note"><a href="https://shipsite.ai">{strings.footerCredit}</a></p>
+        </>
+      )}
+    >
       {groups.map((group) => (
-        <div key={group.title} className="footer-groups">
+        <nav key={group.title} aria-label={group.title}>
           <strong>{group.title}</strong>
-          <div>
-            {group.links.map((link) => (
-              <a key={link.href} href={link.href}>{link.label}</a>
-            ))}
-          </div>
-        </div>
+          {group.links.map((link) => (
+            <a key={link.href} href={link.href}>{link.label}</a>
+          ))}
+        </nav>
       ))}
-      {config.footerNote ? <p>{config.footerNote}</p> : null}
-      <p><a href="https://shipsite.ai">{strings.footerCredit}</a></p>
-    </footer>
+    </Footer>
   );
 }

@@ -19,24 +19,24 @@
     {
       "id": "tool",
       "title": "Make the tag",
-      "body": "Type the artist name, or a custom English line of at most 50 characters. Pick one of five named voices, listen, then take the MP3 and the WAV."
+      "body": "Type the artist name, or switch to Custom line and type up to 50 characters. The four built-in lines are [Name] on the beat, Prod by [Name], [Name] made this beat, and [Name] on the track. Pick one of five styles, press Generate the tag, then play the take before you download."
     },
     {
       "id": "limits",
       "title": "What this trial does not do",
-      "body": "This trial is a short spoken signature, not a studio session. The line stays inside 50 characters, and the result is one English voice plus the download files.",
+      "body": "The result is one short English line, spoken in the browser and encoded as MP3 and WAV. It is not a session, a mix, or a cloned voice.",
       "items": [
         {
-          "title": "No voice cloning",
-          "body": "The five voices are fixed styles. The page will not copy a real person's voice, a celebrity, or a recording you upload."
+          "title": "Five styles, no cloning",
+          "body": "Deep Male, Whisper Female, High Female, Robot, and Stutter are the whole set, spoken by Kokoro-82M. The page will not copy a person from a recording you upload."
         },
         {
-          "title": "No beat, no mix",
-          "body": "You get the spoken tag only. There is no instrumental, no full mix, and no placement on a timeline."
+          "title": "No beat and no timeline",
+          "body": "You get the spoken tag only. Optional kick and siren hits are synthesized in the page, off by default, and they are not a full beat."
         },
         {
           "title": "English, short, on this device",
-          "body": "Speech is English. A phone can be slower than a desktop, and it is not blocked. The files stay on your device."
+          "body": "Speech is English and the line stops at 50 characters. A phone can be slower than a desktop. The files stay on your device."
         }
       ]
     },
@@ -47,15 +47,15 @@
       "items": [
         {
           "title": "Hear it before you keep it",
-          "body": "The spoken line plays on the page. You download only after you have heard that take."
+          "body": "Play and Pause sit on the take. Download MP3 and Download WAV stay quiet until that render exists."
         },
         {
           "title": "Two files, one take",
-          "body": "The same rendered take is offered as MP3 and as WAV, so a draft and a session file come from one listen."
+          "body": "Both downloads are encoded from the same render you just heard, not from a second pass."
         },
         {
           "title": "No account wall",
-          "body": "The trial does not ask you to sign in, and it shows no price. Open the page and generate."
+          "body": "The trial does not ask you to sign in, and it shows no price. Open the page and press Generate the tag."
         }
       ]
     }

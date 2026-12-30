@@ -14,13 +14,9 @@ export function HomePage({ content, config }: NativeRouteProps) {
       </a>
       <SiteHeader config={config} />
       <main id="main">
-        <h1 className="tool-title">{content.h1}</h1>
-        <section id="tool" aria-labelledby="tool-heading">
-          <h2 id="tool-heading" className="ss-sr">
-            {content.h1}
-          </h2>
-          <ProducerTagTool strings={strings} />
-        </section>
+        <HeroTool id="tool" title={content.h1}>
+          <ProducerTagTool strings={strings} showSample={false} />
+        </HeroTool>
         {content.sections.map((section) => (
           <Section key={section.id} id={section.id} title={section.title}>
             <SectionBody section={section} />

@@ -1,0 +1,77 @@
+{
+  "title": "Producer Tag Generator: terms of use",
+  "description": "Rules for the file you download and the words you type, plus what this site does not warrant.",
+  "h1": "Terms",
+  "heroText": "These terms are the rules for the file you download and for the words you type.",
+  "ctas": [
+    {
+      "label": "Write a question",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "your-words",
+      "title": "Your words",
+      "body": "The file you download is the output of the line you typed. You carry the duty for those words and for anything you combine with the file.",
+      "items": [
+        {
+          "title": "Right to the name",
+          "body": "Type an artist name only when you have the right to put it on a tag. The site does not grant that right."
+        },
+        {
+          "title": "No impersonation",
+          "body": "Do not use a take to pass the credit off as another person's. The file is a generated reading, not a permission slip."
+        }
+      ]
+    },
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "The generator is free to use, with no checkout. It can change as styles are improved, and it is not a warranty that the take will sit in every mix.",
+      "items": [
+        {
+          "title": "A payment request",
+          "body": "A payment request that names this generator is not from this site."
+        },
+        {
+          "title": "Questions",
+          "body": "A question about these terms goes through the [contact form](/contact/)."
+        }
+      ]
+    },
+    {
+      "id": "not-affiliated",
+      "title": "Not affiliated",
+      "body": "The site is not affiliated with, sponsored by, or endorsed by any DAW, sample library, or other tag product it names.",
+      "items": [
+        {
+          "title": "Names are for clarity",
+          "body": "Product names appear so you can tell this tool from another. That mention is not a partnership."
+        },
+        {
+          "title": "Who operates it",
+          "body": "Who operates the site is stated on the [about page](/about/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms",
+    "description": "Terms for using the free generator on Producer Tag Generator.",
+    "author": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/terms/"
+  }
+}

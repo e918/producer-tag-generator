@@ -1,0 +1,283 @@
+{
+  "title": "How to Make a Producer Tag",
+  "description": "How to make a producer tag by recording, by sampling, or by generating a short English line. Placement, loudness, and a worked 140 BPM example.",
+  "h1": "How to Make One that sticks",
+  "heroText": "A producer tag is a short audio signature, often a voice saying the producer's name, placed on a beat so listeners can tell who made it. You can record it, build it from samples, or generate the spoken line and then place the file yourself.",
+  "ctas": [
+    {
+      "label": "Generate the spoken line",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "What a tag is",
+      "href": "/what-is-a-producer-tag/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "record",
+      "title": "Record your own voice",
+      "body": "A phone or a cheap interface is enough if the room is quiet and the line is short. The recording is the tag only after you trim it and place it.",
+      "steps": [
+        {
+          "title": "Write one line",
+          "body": "Say the name, or the name plus a two-word catch. Read it aloud once before you hit record so the length is obvious."
+        },
+        {
+          "title": "Record three takes",
+          "body": "Stand close, keep the gain out of the red, and stop each take as soon as the last word ends. Noise between words is what you will hear on a sparse beat."
+        },
+        {
+          "title": "Trim to the words",
+          "body": "Cut the breath before the first word and the tail after the last. A tag that starts late sounds like a mistake in the first bar."
+        },
+        {
+          "title": "Export a WAV",
+          "body": "Keep a WAV for the session. An MP3 is fine for a quick preview, not for the file you will process again."
+        }
+      ]
+    },
+    {
+      "id": "samples",
+      "title": "Build one from samples",
+      "body": "A sample tag is a short hit, a chopped phrase, or a stack of both. The risk is the source, not the edit.",
+      "steps": [
+        {
+          "title": "Use audio you can clear",
+          "body": "Pack sounds, your own recordings, and public-domain material are the safe pile. A famous acapella is someone else's recording."
+        },
+        {
+          "title": "Keep it under two seconds",
+          "body": "Chop to the hit that identifies you. A long sample fights the verse instead of marking the beat."
+        },
+        {
+          "title": "Pitch or filter once",
+          "body": "One obvious move, such as a pitch drop or a telephone filter, is a signature. Three moves at once is a mess."
+        },
+        {
+          "title": "Note the source",
+          "body": "Write down where the hit came from before you forget. If you cannot name the license, do not put it on a beat you sell."
+        }
+      ]
+    },
+    {
+      "id": "generator",
+      "title": "Generate the spoken line",
+      "body": "When you do not want to record, a generator speaks a written line and gives you a file to place. It does not pick the bar, and it does not clear a sample you did not make.",
+      "steps": [
+        {
+          "title": "Type the line",
+          "body": "On Producer Tag Generator the line is your artist name or custom text of at most 50 characters. Longer copy belongs in the song, not the tag."
+        },
+        {
+          "title": "Pick one voice",
+          "body": "Five named English voices are the whole set, spoken by Kokoro-82M in the browser. None of them is a copy of a real producer, and the page will not clone a voice from a file."
+        },
+        {
+          "title": "Listen, then download",
+          "body": "Play the take on the page. Keep the MP3 for a quick send and the WAV for the session. Both are that same render."
+        },
+        {
+          "title": "Place it yourself",
+          "body": "The file is the signature only. You still drop it on a track, set its level, and decide whether it sits dry or with your own send."
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "title": "Place it on the beat",
+      "body": "Placement is what makes a short file a tag. The same recording can mark a beat or disappear under the snare, depending on the bar you choose.",
+      "steps": [
+        {
+          "title": "Open the first bars",
+          "body": "Most tags land in the intro, before the verse, or on the hook. Pick one spot and leave the rest of the song alone."
+        },
+        {
+          "title": "Sit it against 140 BPM",
+          "body": "At 140 BPM a bar is about 1.7 seconds. A tag near that length fills one bar; a shorter one can sit on the downbeat and leave the rest clear."
+        },
+        {
+          "title": "Leave a gap if you add space",
+          "body": "If you send the tag to delay, shorten the dry phrase first. A long line plus repeats will cover the next vocal."
+        },
+        {
+          "title": "Check on a phone speaker",
+          "body": "If the name is unclear on a small speaker, the tag failed. Raise the voice or cut a competing hat before you add more effects."
+        }
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "A worked drop at 140 BPM",
+      "body": "This is a placement example for your own session, not a measurement from another site and not a file this page ships. 60 seconds divided by the beat rate is the length of one beat, not one bar. In 4/4 a bar is four times that, about 1.71 seconds at 140 BPM.",
+      "table": {
+        "caption": "Worked example: one bar at 140 BPM",
+        "columns": [
+          "Moment",
+          "Bar time",
+          "What you do"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Beat 1",
+              "0.00 s",
+              "In this example, place the start of the WAV on the first beat of the intro bar."
+            ],
+            "status": "working",
+            "recordKey": "tag-140-downbeat",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Tempo"
+          },
+          {
+            "cells": [
+              "Beat 2",
+              "0.43 s",
+              "One beat is 60 divided by 140, about 0.43 seconds. This example keeps the spoken name inside that beat."
+            ],
+            "status": "working",
+            "recordKey": "tag-140-beat2",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Tempo"
+          },
+          {
+            "cells": [
+              "Bar ends",
+              "1.71 s",
+              "Four of those beats end near 1.71 seconds. In this example, cut the tag before the next downbeat."
+            ],
+            "status": "working",
+            "recordKey": "tag-140-end",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Tempo"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "loudness",
+      "title": "Loudness and space",
+      "body": "A tag should read as a voice in the beat, not as a second master. Space effects are optional, and they belong on a send you can turn down.",
+      "items": [
+        {
+          "title": "Level under the vocal",
+          "body": "If a rapper comes in next, the tag sits a little under that vocal. If the intro is empty, it can be the loudest thing for one bar."
+        },
+        {
+          "title": "Reverb on a send",
+          "body": "A short plate makes a dry voice sit in a room. Print it only when you are sure, because a baked reverb cannot be removed."
+        },
+        {
+          "title": "Delay as an echo, not a smear",
+          "body": "A single repeat, quieter than the dry word, can mark the name. Several repeats at the same level will cover the next bar."
+        },
+        {
+          "title": "Do not limit the tag alone",
+          "body": "Heavy limiting on a two-second file makes the breaths as loud as the name. Trim first, then a light fade."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Generate the line, then place it",
+      "body": "When the line is written, the spoken file is one step on the [home tool](/). Placement stays in your session."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should a producer tag be?",
+      "answer": "Short enough to finish inside a bar or two. At 140 BPM one 4/4 bar is about 1.71 seconds and two bars are about 3.43 seconds, so that is under about 3.4 seconds of spoken audio. A longer line stops being a signature and starts being an intro."
+    },
+    {
+      "question": "Should I record the tag or generate it?",
+      "answer": "Record when you want your own voice and you have a quiet room. Generate when you want a written line spoken without a session. Either way you still place the file on the beat yourself."
+    },
+    {
+      "question": "Can I put a generated tag on beats I sell?",
+      "answer": "You can use the recording of your own line on beats you sell. That is not a license to imitate a named person, and it is not a clearance for a sample you did not make. The [terms](/terms/) state the boundary."
+    },
+    {
+      "question": "What if the generated voice sounds flat?",
+      "answer": "Pick another of the five voices and shorten the line. Space, level, and the bar you choose are still your mix. The generator does not add a beat or a finished radio drop."
+    },
+    {
+      "question": "Do I need a studio microphone?",
+      "answer": "No. A quiet room and a close phone recording can be enough for a name. If the room is noisy, generating the line avoids that noise entirely."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How to Make a Producer Tag",
+        "author": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "mainEntityOfPage": "https://site.example/how-to-make-a-producer-tag/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long should a producer tag be?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Short enough to finish inside a bar or two. At 140 BPM one 4/4 bar is about 1.71 seconds and two bars are about 3.43 seconds, so that is under about 3.4 seconds of spoken audio. A longer line stops being a signature and starts being an intro."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I record the tag or generate it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Record when you want your own voice. Generate when you want a written line spoken without a session."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I put a generated tag on beats I sell?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can use the recording of your own line on beats you sell. That is not a license to imitate a named person."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the generated voice sounds flat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pick another of the five voices and shorten the line. Space and level are still your mix."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a studio microphone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A quiet room and a close phone recording can be enough, or you can generate the line."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

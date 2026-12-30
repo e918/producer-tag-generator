@@ -1,0 +1,135 @@
+{
+  "title": "Producer Tag Maker for a beat drop",
+  "description": "Producer Tag Maker speaks a short English line for the front of a beat. Five voices, a listen on the page, then MP3 and WAV. No sign-in.",
+  "h1": "Tag Maker for a beat drop",
+  "heroText": "This producer tag maker is the same browser tool, opened for the drop you put on a beat. Type the line, pick a voice, listen, and keep the files. It does not build the beat.",
+  "ctas": [
+    {
+      "label": "Make a drop tag",
+      "href": "/producer-tag-maker/",
+      "primary": true
+    },
+    {
+      "label": "How to place one",
+      "href": "/how-to-make-a-producer-tag/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Tag Maker",
+      "body": "The line is already aimed at a beat drop: a short English phrase a listener can catch in the first bars. Choose one of the five voices and keep the take that fits the beat."
+    },
+    {
+      "id": "maker-angle",
+      "title": "A drop, not a full intro",
+      "body": "A beat tag has to be heard and gone. This page starts from that job, so the line you type is the only thing the voice will say.",
+      "items": [
+        {
+          "title": "Say the name once",
+          "body": "A name, or a name plus one short phrase, is enough for the first bars. Extra words get cut by the character limit on the line."
+        },
+        {
+          "title": "Leave room in the mix",
+          "body": "The file is dry speech plus the chosen voice. You still place it, and you still set its level against the drums."
+        },
+        {
+          "title": "Same files as the home tool",
+          "body": "You leave with the rendered MP3 and WAV of that take. The [home tool](/) is the same generator if you want a plain start."
+        }
+      ]
+    },
+    {
+      "id": "after-the-drop",
+      "title": "After the file lands",
+      "body": "Drop the WAV into the session and audition it against the drums before you bounce a preview. The [placement guide](/how-to-make-a-producer-tag/) walks the bar choices this page does not.",
+      "steps": [
+        {
+          "title": "Import the WAV",
+          "body": "Put the WAV on its own track so you can move it without touching the beat."
+        },
+        {
+          "title": "Audition the first bars",
+          "body": "Play the opening and decide whether the name is clear before the drums fill in."
+        },
+        {
+          "title": "Keep one take",
+          "body": "If the voice fights the beat, generate again on this page rather than stacking two tags."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does this page make the beat too?",
+      "answer": "No. It speaks the tag line and gives you the audio file. The beat, the drums, and the mix stay in your session."
+    },
+    {
+      "question": "Is a beat tag different from a producer tag?",
+      "answer": "On a beat you sell, they are the same job: a short mark so the buyer knows who made it. This page starts from the drop at the front of that beat."
+    },
+    {
+      "question": "Which file should go in the session?",
+      "answer": "Use the WAV in the session so later processing starts from the render, not from a compressed preview. Keep the MP3 for a quick send."
+    },
+    {
+      "question": "Can I add echo after I download?",
+      "answer": "Yes. The file is dry speech. Delay, level, and the bar you choose are mix decisions, covered in the how-to, not baked into the download."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Producer Tag Generator",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "A producer tag maker that speaks a short English line and returns MP3 and WAV in the browser."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does this page make the beat too?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It speaks the tag line and gives you the audio file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a beat tag different from a producer tag?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On a beat you sell, they are the same job: a short mark so the buyer knows who made it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which file should go in the session?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the WAV in the session. Keep the MP3 for a quick send."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I add echo after I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The file is dry speech. Delay and level are mix decisions."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

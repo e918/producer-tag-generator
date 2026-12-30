@@ -1,0 +1,16 @@
+{
+  "name": "Producer Tag Generator",
+  "short_name": "Producer Tag Generator",
+  "description": "Type your artist name, pick a line, and download a short producer tag as MP3 and WAV. Free in the browser, no sign-in.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#16191e",
+  "theme_color": "#16191e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

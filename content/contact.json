@@ -1,0 +1,74 @@
+{
+  "title": "Producer Tag Generator: contact the owner",
+  "description": "Write through the form on this page. What to include for a wrong take, a missing piece, or a privacy request.",
+  "h1": "Contact",
+  "heroText": "Write through the form on this page. That form is how you reach the owner, and the site keeps the message for them.",
+  "ctas": [
+    {
+      "label": "Generate a tag",
+      "href": "/producer-tag-maker/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "Three kinds of note can be acted on. Put the matching detail in the message.",
+      "items": [
+        {
+          "title": "A wrong take",
+          "body": "Include the line you typed and the result you expected. Those two are what a comparison needs."
+        },
+        {
+          "title": "A missing piece",
+          "body": "Name the job you wanted the tag to do, in one sentence, so a change has a target."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say it is a privacy request and quote enough of the earlier message to find it. What is stored is in the [privacy notes](/privacy/)."
+        },
+        {
+          "title": "What comes back",
+          "body": "The owner reads the message the form keeps. This page does not guarantee a reply time."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Some messages have nothing here to act on.",
+      "items": [
+        {
+          "title": "Another product",
+          "body": "A broken file or account on another tag site is not something this form can fix."
+        },
+        {
+          "title": "A bill",
+          "body": "This generator has no receipt to look up. A charge from somewhere else is not this site's."
+        },
+        {
+          "title": "Name clearance",
+          "body": "The owner cannot tell you that you may use someone else's name. The [terms](/terms/) put that duty on you."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact",
+    "description": "How to write to the owner of Producer Tag Generator through the form on this page.",
+    "author": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/contact/"
+  }
+}

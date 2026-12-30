@@ -1,0 +1,77 @@
+{
+  "title": "Producer Tag Generator: about this site",
+  "description": "Who this free generator is for, how a take is made, what it leaves out, and who runs the site.",
+  "h1": "About",
+  "heroText": "Producer Tag Generator is for producers who want a spoken stamp on a beat without booking a booth.",
+  "ctas": [
+    {
+      "label": "Generate a tag",
+      "href": "/producer-tag-maker/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-a-tag-is-made",
+      "title": "How a take is made",
+      "body": "The tool reads an artist name or a custom line and speaks it in the browser. You get an MP3 and a WAV back, with no sign-in.",
+      "items": [
+        {
+          "title": "Browser limit",
+          "body": "A browser that cannot play generated audio cannot finish the take. There is no separate app to install."
+        },
+        {
+          "title": "Styles",
+          "body": "How the styles differ is the [voice style method](/methodology/)."
+        }
+      ]
+    },
+    {
+      "id": "what-it-leaves-out",
+      "title": "What it leaves out",
+      "body": "A few jobs are left out on purpose, not because the browser cannot do them.",
+      "items": [
+        {
+          "title": "Your microphone",
+          "body": "It does not record a microphone. A take in your own voice is a session you record elsewhere."
+        },
+        {
+          "title": "A full beat",
+          "body": "It does not write drums, melody, or an intro. The result is the spoken stamp only."
+        },
+        {
+          "title": "Other languages",
+          "body": "The spoken take is English. A line in another language is outside what this generator speaks."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "An independent site run by its owner, with no name.",
+      "items": [
+        {
+          "title": "Reach the owner",
+          "body": "Write through the form on the [contact page](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "About",
+    "description": "Who Producer Tag Generator is for, how a take is made, and who runs the site.",
+    "author": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/about/"
+  }
+}

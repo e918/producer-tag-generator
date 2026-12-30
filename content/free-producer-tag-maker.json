@@ -1,0 +1,131 @@
+{
+  "title": "Free Producer Tag Maker, no sign-in",
+  "description": "Free Producer Tag Maker speaks your line in the browser and gives you the MP3 and WAV. No account, no checkout, and no price on the page.",
+  "h1": "Free Maker, no account",
+  "heroText": "This free producer tag maker is the trial itself: the listen and both downloads cost nothing, and the page never asks you to sign in. There is no checkout because this version does not sell a plan.",
+  "ctas": [
+    {
+      "label": "Make a free tag",
+      "href": "/free-producer-tag-maker/",
+      "primary": true
+    },
+    {
+      "label": "Read the terms",
+      "href": "/terms/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Free Maker",
+      "body": "Type the line, pick one of five voices, and download the take. The page does not count generations, and it does not hold a file after you leave."
+    },
+    {
+      "id": "free-use",
+      "title": "What free covers",
+      "body": "Free here means the spoken tag and both files, with no account. It does not mean an unlimited studio, and it does not mean someone else's voice.",
+      "items": [
+        {
+          "title": "No sign-in, no price",
+          "body": "You can generate and download without creating an account. The page shows no plan and takes no payment."
+        },
+        {
+          "title": "Your device does the work",
+          "body": "The voice is rendered in the browser. A slow phone still runs the job; it is not turned away."
+        },
+        {
+          "title": "Commercial use of your line",
+          "body": "You may use the recording of your own line on beats you sell. The voice styles are not a license to imitate a named person."
+        }
+      ]
+    },
+    {
+      "id": "not-a-plan",
+      "title": "Nothing to upgrade",
+      "body": "This trial has nothing to buy, no credit pack, and no queue you can skip. If a result sounds wrong, write through the form on the [contact page](/contact/) and include the line you typed plus the voice you picked.",
+      "items": [
+        {
+          "title": "Same tool, free start",
+          "body": "The [home page](/) opens the same generator. This page only spells out that the trial stays free."
+        },
+        {
+          "title": "Questions about rights",
+          "body": "What you may do with the file, and what the site will not do, is on the [terms page](/terms/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the free maker a demo that watermarks the file?",
+      "answer": "No. The download is the rendered take, MP3 and WAV, with no watermark and no account gate. The trial simply does not sell a larger studio."
+    },
+    {
+      "question": "Will I be asked to pay after a few tags?",
+      "answer": "No. This version has no meter and no checkout. You can generate again without buying credits."
+    },
+    {
+      "question": "Who do I write if a download fails?",
+      "answer": "Use the form on the contact page. Include the line you typed, the voice you picked, and the browser you were in, so the note can be checked."
+    },
+    {
+      "question": "Does free include a custom voice from my recording?",
+      "answer": "No. Free covers the five built-in voices and your typed line. Uploading a voice to copy is outside this trial."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Producer Tag Generator",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "A free producer tag maker with no sign-in that returns MP3 and WAV from a short English line."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the free maker a demo that watermarks the file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The download is the rendered take, with no watermark and no account gate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I be asked to pay after a few tags?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This version has no meter and no checkout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who do I write if a download fails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the form on the contact page and include the line, the voice, and the browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does free include a custom voice from my recording?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Free covers the five built-in voices and your typed line."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "title": "What Is a Producer Tag",
+  "description": "What is a producer tag: a short audio signature on a beat, often a spoken name, not a text label and not an artist-name idea. How it differs from a drop and a sample.",
+  "h1": "What It Is: a spoken signature",
+  "heroText": "A producer tag is a short sound a beatmaker puts on a track so people can tell who made the beat. It is usually a voice saying a name or a catchphrase, and it is part of the audio, not a caption under the video.",
+  "ctas": [
+    {
+      "label": "Make a spoken tag",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "How to make one",
+      "href": "/how-to-make-a-producer-tag/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "title": "The audio mark on a beat",
+      "body": "Listeners learn the voice the way they learn a logo. Once the same short phrase shows up on several beats, the tag does the identifying, even when the beat itself changes.",
+      "items": [
+        {
+          "title": "A voice, a hit, or both",
+          "body": "The common form is a spoken name. Some producers use a sound hit, a chopped phrase, or a voice stacked on a hit."
+        },
+        {
+          "title": "Short on purpose",
+          "body": "It has to finish before the verse needs the space. A tag that talks through the hook stops being a mark and becomes clutter."
+        },
+        {
+          "title": "Repeated on purpose",
+          "body": "One clever line used once is an ad-lib. The same line on many beats is the tag. Consistency is the point."
+        },
+        {
+          "title": "Heard, not read",
+          "body": "A filename, a video title, or a text credit can name you too. None of those is the tag, because the tag plays inside the beat."
+        }
+      ]
+    },
+    {
+      "id": "not-a-name",
+      "title": "Not a name, and not a YouTube label",
+      "body": "People search this phrase when they want a stage name, or when they want keywords for a video. Those are different jobs, and this site does not do them.",
+      "items": [
+        {
+          "title": "Not an artist-name list",
+          "body": "The page will not invent a stage name for you. You bring the name, or you bring a line you already use."
+        },
+        {
+          "title": "Not video keywords",
+          "body": "A producer tag is not the text tags on a video upload. Typing keywords into a description does not put a voice on the beat."
+        },
+        {
+          "title": "Not a celebrity impression",
+          "body": "Copying a famous producer's voice, or a line they own, is their signature. This site will not clone a real person."
+        }
+      ]
+    },
+    {
+      "id": "neighbors",
+      "title": "Tag, drop, and sample",
+      "body": "Three short audio ideas get mixed up in beat-selling talk. They can share a file, and they still do different work. [Wikipedia](https://en.wikipedia.org/wiki/Producer_tag) describes the tag as a sound mark on a recording.",
+      "table": {
+        "caption": "Three short sounds people mix up",
+        "columns": [
+          "Thing",
+          "Job",
+          "Typical length"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Producer tag",
+              "Identify who made the beat",
+              "A short sound, often at the start"
+            ],
+            "status": "working",
+            "recordKey": "def-tag",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Producer_tag"
+          },
+          {
+            "cells": [
+              "DJ drop",
+              "Name a host over a track",
+              "A few seconds, often with a bed"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "def-drop",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Producer_tag"
+          },
+          {
+            "cells": [
+              "Sample",
+              "Chop a recorded hit into a signature",
+              "A one-shot or a short phrase"
+            ],
+            "status": "working",
+            "recordKey": "def-sample",
+            "evidenceRefs": [
+              "ev_053"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://tagyourbeat.com/how-to-make-a-producer-tag"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "on-a-beat",
+      "title": "Where it sits in a beat",
+      "body": "On beats sold online, the tag is how a buyer remembers the maker after the preview ends. Placement still belongs to the session, which the [how-to](/how-to-make-a-producer-tag/) covers step by step.",
+      "items": [
+        {
+          "title": "Intro or hook",
+          "body": "The usual spots are the opening bar and the turn into the hook. Both let the name land before the verse fills the spectrum."
+        },
+        {
+          "title": "Under, not over, the vocal",
+          "body": "When a rapper is in, the tag ducks or waits. A name shouted over a verse is an interruption, not a signature."
+        },
+        {
+          "title": "Same voice, many beats",
+          "body": "Changing the voice every week makes buyers relearn you. Pick one and keep it until the catalog is recognizable."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is a producer tag the same as a beat tag?",
+      "answer": "In beat-selling talk, yes. Both mean the short audio mark on the beat, usually a spoken name. A text credit in a video description is a different thing."
+    },
+    {
+      "question": "Does every beat need one?",
+      "answer": "No. A tag helps when many people hear your beats and you want them to connect the sound to you. A private sketch does not need one."
+    },
+    {
+      "question": "Can a producer tag be a sound instead of a voice?",
+      "answer": "Yes. A hit, a chop, or a stack can identify you if you repeat it. A spoken name is simply the form most listeners catch on a first play."
+    },
+    {
+      "question": "Who owns the tag?",
+      "answer": "You own the line you wrote and the recording you made or commissioned, subject to the voice license and any sample you used. A famous catchphrase is not yours because you can type it."
+    },
+    {
+      "question": "What does this site make, then?",
+      "answer": "It speaks an English line you type and gives you the audio file. It does not name you, tag a video, or imitate a real producer. Start on the [home page](/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "What Is a Producer Tag",
+        "author": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "mainEntityOfPage": "https://site.example/what-is-a-producer-tag/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is a producer tag the same as a beat tag?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In beat-selling talk, yes. Both mean the short audio mark on the beat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does every beat need one?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A tag helps when you want listeners to connect the sound to you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a producer tag be a sound instead of a voice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. A hit, a chop, or a stack can identify you if you repeat it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who owns the tag?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You own the line you wrote and the recording you made, subject to the voice license and any sample."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does this site make, then?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It speaks an English line you type and gives you the audio file."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

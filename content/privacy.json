@@ -1,0 +1,67 @@
+{
+  "title": "Producer Tag Generator: privacy notes",
+  "description": "What stays on your device when you generate a tag, what a contact message stores, and how to ask for deletion.",
+  "h1": "Privacy",
+  "heroText": "This page says what Producer Tag Generator keeps when you generate a tag or write to the owner.",
+  "ctas": [
+    {
+      "label": "Ask for deletion",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "on-device",
+      "title": "The take on your device",
+      "body": "The spoken take is rendered in your browser from the line you type. Saving it is a download on your device, and this site does not keep a library of those files.",
+      "items": [
+        {
+          "title": "No profile",
+          "body": "No profile is created for a take, so there is no account record to export."
+        },
+        {
+          "title": "No voice file from you",
+          "body": "You do not send a recording of yourself. The styles already on the page do the speaking."
+        }
+      ]
+    },
+    {
+      "id": "messages-kept",
+      "title": "Messages the form keeps",
+      "body": "A message sent through the [contact form](/contact/) is stored so the owner can read it. That store is not a public page.",
+      "items": [
+        {
+          "title": "What not to send",
+          "body": "Do not put a password or a card number in the form. The form is a message, not a login and not a checkout."
+        },
+        {
+          "title": "Deletion",
+          "body": "Send a new message that says deletion and quotes the earlier note, so the stored copy can be found and removed."
+        }
+      ]
+    },
+    {
+      "id": "not-sold",
+      "title": "Not sold",
+      "body": "The owner reads contact messages to answer them. They are not sold to a data broker and not used to build an ad profile of people who generate tags."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy",
+    "description": "What Producer Tag Generator stores and how to ask for a contact message to be deleted.",
+    "author": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/privacy/"
+  }
+}

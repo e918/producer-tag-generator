@@ -1,0 +1,140 @@
+{
+  "title": "Producer Tag Generator: free English tag",
+  "description": "Producer Tag Generator turns an artist name or a line of at most 50 characters into a short English producer tag. No sign-in. MP3 and WAV stay in the browser.",
+  "h1": "Producer Tag Generator",
+  "heroText": "A producer tag generator that speaks your artist name, or any English line of at most 50 characters, and hands back a few-second recording. The page plays it, then offers the rendered MP3 and WAV. Nothing is uploaded, and no account is asked for.",
+  "ctas": [
+    {
+      "label": "Make my tag",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "What a tag is",
+      "href": "/what-is-a-producer-tag/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Make the tag",
+      "body": "Type the artist name, or a custom English line of at most 50 characters. Pick one of five named voices, listen, then take the MP3 and the WAV."
+    },
+    {
+      "id": "limits",
+      "title": "What this trial does not do",
+      "body": "This trial is a short spoken signature, not a studio session. The line stays inside 50 characters, and the result is one English voice plus the download files.",
+      "items": [
+        {
+          "title": "No voice cloning",
+          "body": "The five voices are fixed styles. The page will not copy a real person's voice, a celebrity, or a recording you upload."
+        },
+        {
+          "title": "No beat, no mix",
+          "body": "You get the spoken tag only. There is no instrumental, no full mix, and no placement on a timeline."
+        },
+        {
+          "title": "English, short, on this device",
+          "body": "Speech is English. A phone can be slower than a desktop, and it is not blocked. The files stay on your device."
+        }
+      ]
+    },
+    {
+      "id": "why-here",
+      "title": "Why producers try it here",
+      "body": "Beat sellers need a recognizable spoken signature they can drop on a beat without booking a session. This page does that job before you leave.",
+      "items": [
+        {
+          "title": "Hear it before you keep it",
+          "body": "The spoken line plays on the page. You download only after you have heard that take."
+        },
+        {
+          "title": "Two files, one take",
+          "body": "The same rendered take is offered as MP3 and as WAV, so a draft and a session file come from one listen."
+        },
+        {
+          "title": "No account wall",
+          "body": "The trial does not ask you to sign in, and it shows no price. Open the page and generate."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the tag leave this browser?",
+      "answer": "No. The line is spoken on your device, and the MP3 and WAV are files you download. The page does not keep a copy after you leave."
+    },
+    {
+      "question": "Can I sell beats that use the file?",
+      "answer": "You may use the recording of your own line on beats you sell. That is not a license to imitate a named person. The boundary is on the terms page."
+    },
+    {
+      "question": "Why is there no price?",
+      "answer": "This version is a free trial with no checkout. There is no plan to buy and no credit pack on the page."
+    },
+    {
+      "question": "What if the name is longer than the box allows?",
+      "answer": "Shorten it to 50 characters or fewer, including spaces. A tag is a signature, not a sentence, so the limit matches the job."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Producer Tag Generator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Producer Tag Generator",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Turns an artist name or a line of at most 50 characters into a short English producer tag and returns MP3 and WAV in the browser."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the tag leave this browser?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The line is spoken on your device, and the MP3 and WAV are files you download."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I sell beats that use the file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You may use the recording of your own line on beats you sell. That is not a license to imitate a named person."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is there no price?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This version is a free trial with no checkout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the name is longer than the box allows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Shorten it to 50 characters or fewer, including spaces."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

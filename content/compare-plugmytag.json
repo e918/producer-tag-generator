@@ -1,0 +1,207 @@
+{
+  "title": "PlugMyTag and This Tool",
+  "description": "PlugMyTag and this tool compared from the plugmytag-local repository read on 2 Dec 2026. Their offline app is stronger if you want a desktop install. This page stays in the browser.",
+  "h1": "PlugMyTag beside this tool",
+  "heroText": "plugmytag-local is a free offline desktop app for a producer tag, with its own install and its own voices. Producer Tag Generator stays in the browser: type a short English line, listen, and download MP3 and WAV. If you want a desktop install, use theirs.",
+  "ctas": [
+    {
+      "label": "Make a tag in the browser",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See TagYourBeat notes",
+      "href": "/compare/tagyourbeat/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "where-they-win",
+      "title": "Where PlugMyTag is stronger",
+      "body": "The repository read on 2 Dec 2026 is a local app, not a web page. That shape wins for anyone who wants the generator off the browser. The [repository](https://github.com/AUstnnnnnn/plugmytag-local) is the source for the points below.",
+      "items": [
+        {
+          "title": "A desktop install",
+          "body": "The README describes a local app you install and run on your machine. This trial has no installer. It runs when you open the page."
+        },
+        {
+          "title": "Offline after setup",
+          "body": "Once their app is installed, generation does not need this website. This page needs the browser you already have, and the first load brings the voice with it."
+        },
+        {
+          "title": "Their own voice set",
+          "body": "The project ships its own voices inside the app. This trial's five English voices are a different set, and they are not a port of that app."
+        },
+        {
+          "title": "No account on either side",
+          "body": "Their README presents a free local tool. This trial also skips sign-in. The difference is where the work runs, not a paywall."
+        }
+      ]
+    },
+    {
+      "id": "checked-facts",
+      "title": "Facts checked in the repository",
+      "body": "Rows are what the public repository said when it was read. Anything the README did not state is left out rather than filled in.",
+      "table": {
+        "caption": "plugmytag-local read on 2 Dec 2026",
+        "columns": [
+          "Fact",
+          "What the repository said",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Form",
+              "A local offline app, not a hosted studio",
+              "README"
+            ],
+            "status": "working",
+            "recordKey": "pmt-form",
+            "evidenceRefs": [
+              "ev_025"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://github.com/AUstnnnnnn/plugmytag-local"
+          },
+          {
+            "cells": [
+              "Price",
+              "Presented as free. No pack price was stated in the README.",
+              "README"
+            ],
+            "status": "working",
+            "recordKey": "pmt-price",
+            "evidenceRefs": [
+              "ev_025"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://github.com/AUstnnnnnn/plugmytag-local"
+          },
+          {
+            "cells": [
+              "Where it runs",
+              "On the machine where you install it",
+              "README"
+            ],
+            "status": "working",
+            "recordKey": "pmt-run",
+            "evidenceRefs": [
+              "ev_025"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://github.com/AUstnnnnnn/plugmytag-local"
+          },
+          {
+            "cells": [
+              "Account",
+              "No sign-in was described",
+              "README"
+            ],
+            "status": "working",
+            "recordKey": "pmt-account",
+            "evidenceRefs": [
+              "ev_025"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://github.com/AUstnnnnnn/plugmytag-local"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "here",
+      "title": "What you get on this page",
+      "body": "Stay here when you want the tag without installing an app. Leave for plugmytag-local when you want their desktop build.",
+      "items": [
+        {
+          "title": "Open the page and speak",
+          "body": "No installer. You type the line, pick a voice, and download the take in the same browser tab."
+        },
+        {
+          "title": "Two files from one listen",
+          "body": "The rendered take is offered as MP3 and as WAV. Their export options are theirs; this page does not claim to match an unstated format."
+        },
+        {
+          "title": "Independent",
+          "body": "Producer Tag Generator is not affiliated with plugmytag-local or its author. The name is used so you can tell the two apart."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this page PlugMyTag?",
+      "answer": "No. Producer Tag Generator is an independent site. It is not affiliated with plugmytag-local or its author."
+    },
+    {
+      "question": "When should I install PlugMyTag instead?",
+      "answer": "When you want a desktop app that runs after you install it, with that project's own voices. This trial never leaves the browser and does not offer an installer."
+    },
+    {
+      "question": "Did their README list a price?",
+      "answer": "No pack price was stated in the README read on 2 Dec 2026. It presents a free local tool. This page also takes no payment."
+    },
+    {
+      "question": "Can I use both?",
+      "answer": "Yes. Nothing here locks you to one generator. Make a take in the browser, and keep their app if you want a local install later."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "PlugMyTag and This Tool",
+        "author": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "mainEntityOfPage": "https://site.example/compare/plugmytag/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this page PlugMyTag?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Producer Tag Generator is an independent site and is not affiliated with plugmytag-local."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I install PlugMyTag instead?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When you want a desktop app that runs after you install it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Did their README list a price?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No pack price was stated in the README read on 2 Dec 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use both?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Nothing here locks you to one generator."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

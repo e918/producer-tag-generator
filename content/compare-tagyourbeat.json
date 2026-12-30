@@ -1,0 +1,237 @@
+{
+  "title": "TagYourBeat and This Tool",
+  "description": "TagYourBeat and this tool compared on facts read from TagYourBeat on 2 Dec 2026. Where their packs and studio tools are stronger, and what this free page actually returns.",
+  "h1": "TagYourBeat beside this tool",
+  "heroText": "TagYourBeat is a paid producer-tag studio with credit packs, its own voices, and extra audio tools. Producer Tag Generator is a free browser page that speaks one short English line and returns MP3 and WAV. If you need their studio, use theirs.",
+  "ctas": [
+    {
+      "label": "Make a tag here",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See PlugMyTag notes",
+      "href": "/compare/plugmytag/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "where-they-win",
+      "title": "Where TagYourBeat is stronger",
+      "body": "On the pages read on 2 Dec 2026, TagYourBeat sells a studio, not a single free render. Several jobs on that studio are outside this trial. [Their homepage](https://tagyourbeat.com) is the source for the voice count and the tool list.",
+      "items": [
+        {
+          "title": "Credit packs, not a free studio",
+          "body": "Their [pricing page](https://tagyourbeat.com/pricing) lists one-time packs: Trial Pack $4.99 for 100 credits, Starter Pack $9.99 for 300 credits, and Creator Pack $29.99 for 1,550 credits, as of 2 Dec 2026. This page sells nothing."
+        },
+        {
+          "title": "More voices and a voice lab",
+          "body": "The site describes 25 plus AI voices and a lab where you type a character and it designs a voice. This trial has five fixed English voices and will not design one from a description."
+        },
+        {
+          "title": "A studio around the tag",
+          "body": "The same site lists a beat tagger, an acapella maker, stem splitter, vocal presets, and a voice isolator. This trial returns the spoken tag only."
+        },
+        {
+          "title": "Commercial license on their packs",
+          "body": "Their pricing page says every pack includes a commercial license. This trial's boundary is on the [terms page](/terms/), and it is not their license."
+        }
+      ]
+    },
+    {
+      "id": "checked-facts",
+      "title": "Facts checked on their site",
+      "body": "Rows below are what their public pages said when they were read. A blank is a fact those pages did not state, not a guess.",
+      "table": {
+        "caption": "TagYourBeat pages read on 2 Dec 2026",
+        "columns": [
+          "Fact",
+          "What their page said",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Product",
+              "AI voice tags, sound effects, and a studio of audio tools",
+              "tagyourbeat.com"
+            ],
+            "status": "working",
+            "recordKey": "tyb-product",
+            "evidenceRefs": [
+              "ev_022"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tagyourbeat.com/"
+          },
+          {
+            "cells": [
+              "Trial Pack",
+              "$4.99, struck from $9.99, 100 credits, 10 basic tags",
+              "Pricing"
+            ],
+            "status": "working",
+            "recordKey": "tyb-trial",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tagyourbeat.com/pricing"
+          },
+          {
+            "cells": [
+              "Starter Pack",
+              "$9.99, struck from $19.98, 300 credits, 30 basic tags",
+              "Pricing"
+            ],
+            "status": "working",
+            "recordKey": "tyb-starter",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tagyourbeat.com/pricing"
+          },
+          {
+            "cells": [
+              "Creator Pack",
+              "$29.99, struck from $59.98, 1,550 credits plus 50 bonus, 155 basic tags",
+              "Pricing"
+            ],
+            "status": "working",
+            "recordKey": "tyb-creator",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tagyourbeat.com/pricing"
+          },
+          {
+            "cells": [
+              "Billing",
+              "One-time packs. No monthly plan was stated on the pricing page.",
+              "Pricing"
+            ],
+            "status": "working",
+            "recordKey": "tyb-billing",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tagyourbeat.com/pricing"
+          },
+          {
+            "cells": [
+              "Voice count",
+              "25 plus AI voices, plus a voice lab",
+              "Homepage"
+            ],
+            "status": "working",
+            "recordKey": "tyb-voices",
+            "evidenceRefs": [
+              "ev_022"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tagyourbeat.com/"
+          },
+          {
+            "cells": [
+              "How-to advice",
+              "Record, generate, or use a tag maker; keep it short; place it in the intro or hook",
+              "How-to"
+            ],
+            "status": "working",
+            "recordKey": "tyb-howto",
+            "evidenceRefs": [
+              "ev_027"
+            ],
+            "observedAt": "2026-12-02",
+            "sourceUrl": "https://tagyourbeat.com/how-to-make-a-producer-tag"
+          }
+        ],
+        "lastCheckedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "here",
+      "title": "What you get on this page",
+      "body": "Stay here when you want one English line spoken now, with no account. Leave for TagYourBeat when you want their packs, their voice lab, or the other tools named above.",
+      "items": [
+        {
+          "title": "One line, two files",
+          "body": "You type at most 50 characters, hear one of five voices, and download the MP3 and WAV of that take."
+        },
+        {
+          "title": "No credits to buy",
+          "body": "The trial does not show a price and does not start a payment. Their pack prices above are theirs, not a menu on this site."
+        },
+        {
+          "title": "Independent",
+          "body": "Producer Tag Generator is not affiliated with TagYourBeat. Names are used so you can tell the two pages apart."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this page part of TagYourBeat?",
+      "answer": "No. Producer Tag Generator is an independent site. It is not affiliated with, endorsed by, or part of TagYourBeat."
+    },
+    {
+      "question": "Why are their prices on this page?",
+      "answer": "So you can see what their pricing page listed on 2 Dec 2026, with the link in the table. This site does not sell those packs and does not set those prices."
+    },
+    {
+      "question": "When should I use TagYourBeat instead?",
+      "answer": "When you want their credit packs, the voice lab, or tools beyond a spoken tag, such as stem splitting. This trial only speaks a short English line."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "TagYourBeat and This Tool",
+        "author": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Producer Tag Generator"
+        },
+        "mainEntityOfPage": "https://site.example/compare/tagyourbeat/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this page part of TagYourBeat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Producer Tag Generator is an independent site and is not affiliated with TagYourBeat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why are their prices on this page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "So you can see what their pricing page listed on 2 Dec 2026. This site does not sell those packs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I use TagYourBeat instead?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When you want their credit packs, the voice lab, or tools beyond a spoken tag."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

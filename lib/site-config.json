@@ -1,0 +1,1393 @@
+{
+  "title": "Producer Tag Generator",
+  "description": "Type your artist name, pick a line, and download a short producer tag as MP3 and WAV. Free in the browser, no sign-in.",
+  "brandName": "Producer Tag Generator",
+  "domain": "producer-tag-generator.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Producer Tag Generator: free English tag",
+    "description": "Producer Tag Generator turns an artist name or a line of at most 50 characters into a short English producer tag. No sign-in. MP3 and WAV stay in the browser.",
+    "index": false,
+    "canonical": "/",
+    "navLabel": "Generator",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "a90e5d81348a9a7bd8b3a076bfe4a09b20e457ff7a1bedc42773de5f63df0b8b",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:aaecc9ead9c05c53a096abb618a7feae9acf2cbc222d5745e42587118bd7e3ca",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/producer-tag-maker/",
+    "contentKey": "producer-tag-maker",
+    "title": "Producer Tag Maker for a beat drop",
+    "description": "Producer Tag Maker speaks a short English line for the front of a beat. Five voices, a listen on the page, then MP3 and WAV. No sign-in.",
+    "index": false,
+    "canonical": "/producer-tag-maker/",
+    "navLabel": "Tag Maker",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/producer-tag-maker/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "25d59e693f30bfd23af67a8f80fb7b4b8546d53a5616b18baf53ea33cc8be77a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:5c2a197dd77101ae09d5dfeed0c4aca5a236f8e5b825ea73bdfbf4740caec8fc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/free-producer-tag-maker/",
+    "contentKey": "free-producer-tag-maker",
+    "title": "Free Producer Tag Maker, no sign-in",
+    "description": "Free Producer Tag Maker speaks your line in the browser and gives you the MP3 and WAV. No account, no checkout, and no price on the page.",
+    "index": false,
+    "canonical": "/free-producer-tag-maker/",
+    "navLabel": "Free Maker",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/free-producer-tag-maker/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "35c0e1f6487e9a414f2976b3aabdf7d07a7ac29911f9c8fb602cd656762d389b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:acacb886cf0b03463ce0dd96702f1f32b078341183835622318716325dd104a2",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/how-to-make-a-producer-tag/",
+    "contentKey": "how-to-make-a-producer-tag",
+    "title": "How to Make a Producer Tag",
+    "description": "How to make a producer tag by recording, by sampling, or by generating a short English line. Placement, loudness, and a worked 140 BPM example.",
+    "index": false,
+    "canonical": "/how-to-make-a-producer-tag/",
+    "navLabel": "How to Make One",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/how-to-make-a-producer-tag/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ed1f535f20f01865eacdd4603ffbdfec41012ef3632af177acbd0d3ebfd85d2b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:25f366b75c45e3bbc571eb5155c85d7de533bc59b0affec848e851f23d86a130",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/what-is-a-producer-tag/",
+    "contentKey": "what-is-a-producer-tag",
+    "title": "What Is a Producer Tag",
+    "description": "What is a producer tag: a short audio signature on a beat, often a spoken name, not a text label and not an artist-name idea. How it differs from a drop and a sample.",
+    "index": false,
+    "canonical": "/what-is-a-producer-tag/",
+    "navLabel": "What It Is",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/what-is-a-producer-tag/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "738532dd5a7225a0c1690c76c4b8ae0e5fdf9d1332fcf86173c2fe3e449e2d98",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:80c6c871719c5d448428db3a2ad2486837892a65711edb067cca9a2c56f64f85",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/compare/tagyourbeat/",
+    "contentKey": "compare-tagyourbeat",
+    "title": "TagYourBeat and This Tool",
+    "description": "TagYourBeat and this tool compared on facts read from TagYourBeat on 2 Dec 2026. Where their packs and studio tools are stronger, and what this free page actually returns.",
+    "index": false,
+    "canonical": "/compare/tagyourbeat/",
+    "navLabel": "TagYourBeat",
+    "role": "compare",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/compare/tagyourbeat/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c7a2ade2e1fe9c90035a44b68449387fe6e2f8feac3e64c251535a690ad49415",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:0a266c5fa6776e24871990923fd28deeef187f005c28b29b074dabaf23c06823",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/compare/plugmytag/",
+    "contentKey": "compare-plugmytag",
+    "title": "PlugMyTag and This Tool",
+    "description": "PlugMyTag and this tool compared from the plugmytag-local repository read on 2 Dec 2026. Their offline app is stronger if you want a desktop install. This page stays in the browser.",
+    "index": false,
+    "canonical": "/compare/plugmytag/",
+    "navLabel": "PlugMyTag",
+    "role": "compare",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/compare/plugmytag/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c7a2ade2e1fe9c90035a44b68449387fe6e2f8feac3e64c251535a690ad49415",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:b07b971a625bc1d06f62d0a695a92ab1cc2798452e8e291da431451e778e767b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/methodology/",
+    "contentKey": "methodology",
+    "title": "Producer Tag Generator: voice style method",
+    "description": "Choose a voice style so the name stays clear, then place the tag. The notes cover fixed styles, reverb, and a 140 BPM placement.",
+    "index": false,
+    "canonical": "/methodology/",
+    "navLabel": "Method",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/methodology/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8d14bf610038e74b54efcd2c28c2ff620cd0512970f076f7c49cae2acc5808d9",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:3379d7b6d91e6be9d1a199fa40489d639f87279abd51a426447a59dea747495d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Producer Tag Generator: about this site",
+    "description": "Who this free generator is for, how a take is made, what it leaves out, and who runs the site.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e00d69e3a7d1b1e422efec6b8e5b1dbe263516459d1d61dd3e3c53ccf6a6700f",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:4291a82d325dbd40cc5716d4e9a6c788cb9375db4ea3fa64a51c22df7211be56",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Producer Tag Generator: contact the owner",
+    "description": "Write through the form on this page. What to include for a wrong take, a missing piece, or a privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8587a5a359c7fa01f9e0be6db96b87a9aaaa414a7e59fd935e36f29997a36b0d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:78a9de2305e90bb7f1b251b6ee17d6399a2dd9fe79b8cee02b85d83aea4a008b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Producer Tag Generator: privacy notes",
+    "description": "What stays on your device when you generate a tag, what a contact message stores, and how to ask for deletion.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f4abadb5710089c02ba1c7ddc8c18f59a67ff02bc7f8c53db60cb2a3c2630190",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Producer Tag Generator: terms of use",
+    "description": "Rules for the file you download and the words you type, plus what this site does not warrant.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d876b674ad3f82aa0f4fa5a8fb5823fd68b1ed0ee9f9847498c8774a369235a3",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Producer Tag Generator: cookie notes",
+    "description": "Why this site might set a cookie, why generating a tag does not need one, and how to ask about a stored message.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Producer Tag Generator: cookie notes",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:4e5609f45328d6e00550178e28ba0f53d3156e15d6e2196720fa1f7de6d93851",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-30"
+  }
+],
+  "nav": [
+  {
+    "label": "Generator",
+    "href": "/"
+  },
+  {
+    "label": "Tag Maker",
+    "href": "/producer-tag-maker/"
+  },
+  {
+    "label": "What It Is",
+    "href": "/what-is-a-producer-tag/"
+  }
+],
+  "navGroups": [
+  {
+    "label": "Guides",
+    "items": [
+      {
+        "label": "How to Make One",
+        "href": "/how-to-make-a-producer-tag/"
+      },
+      {
+        "label": "Method",
+        "href": "/methodology/"
+      }
+    ]
+  }
+],
+  "navMore": [],
+  "design": {
+  "background": "#16191e",
+  "surface": "#22272e",
+  "text": "#f2ede4",
+  "accent": "#e8a317",
+  "font": "Source Sans 3, system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "A workbench page: one tool card under a single title line, r",
+  "navigationModel": "Header holds the generator and four destinations; guides and",
+  "heroComposition": "One compact title line, then the workbench filling the scree",
+  "radiusFamily": "10px on the workbench and buttons, tighter on fields",
+  "buttonGeometry": "Flat fill, 10px corners, one accent button",
+  "surfaceTreatment": "One surface step lighter than the ground, no shadow at rest",
+  "backgroundTexture": "none",
+  "dataDisplay": "The take is a waveform strip drawn in code, with duration an",
+  "iconLanguage": "One stroke weight, geometric, no tinted tiles",
+  "sectionSequence": [
+    "tool",
+    "limits",
+    "why-here"
+  ],
+  "density": "compact",
+  "motion": "subtle",
+  "motionMotifs": [
+    "The waveform draws in from the left when a take arrives",
+    "A progress bar fills while the model loads or the take rende"
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 650,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#16191e",
+    "surface": "#22272e",
+    "text": "#f2ede4",
+    "accent": "#e8a317",
+    "secondary": "#8e96a3",
+    "gradient": {
+      "angle": 150,
+      "from": "#2f2a1d",
+      "to": "#55421c"
+    },
+    "font": "Source Sans 3, system-ui, sans-serif",
+    "headingFont": "Outfit, system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "tool": "one bounded card, name field full width, line and style pair",
+    "hero": "title only, no lede above the tool"
+  },
+  "aestheticDirection": "booth take sheet",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 0.8,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your name, a few seconds, a file.",
+    "lede": "Type a name, pick a line and a style, and take the MP3 and the WAV."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one title line over a single workbench card",
+        "source": "tool",
+        "label": "Producer Tag Generator",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "take sheet",
+        "source": "tool",
+        "label": "The workbench",
+        "capability": "producer-tag"
+      },
+      {
+        "type": "prose",
+        "source": "limits",
+        "emphasis": "quiet"
+      },
+      {
+        "type": "prose",
+        "source": "why-here"
+      },
+      {
+        "type": "actions",
+        "source": "why-here",
+        "label": "Make a tag"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/producer-tag-maker/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "source": "tool",
+          "label": "Producer Tag Maker"
+        },
+        {
+          "type": "tool",
+          "source": "tool",
+          "capability": "producer-tag"
+        },
+        {
+          "type": "prose",
+          "source": "maker-angle"
+        },
+        {
+          "type": "prose",
+          "source": "after-the-drop"
+        },
+        {
+          "type": "actions",
+          "source": "after-the-drop",
+          "label": "Make a tag"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/free-producer-tag-maker/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "source": "tool",
+          "label": "Free Producer Tag Maker"
+        },
+        {
+          "type": "tool",
+          "source": "tool",
+          "capability": "producer-tag"
+        },
+        {
+          "type": "prose",
+          "source": "free-use"
+        },
+        {
+          "type": "prose",
+          "source": "not-a-plan"
+        },
+        {
+          "type": "actions",
+          "source": "not-a-plan",
+          "label": "Make a tag"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/how-to-make-a-producer-tag/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "record",
+          "emphasis": "lead"
+        },
+        {
+          "type": "steps",
+          "source": "samples"
+        },
+        {
+          "type": "prose",
+          "source": "generator"
+        },
+        {
+          "type": "prose",
+          "source": "place"
+        },
+        {
+          "type": "prose",
+          "source": "worked"
+        },
+        {
+          "type": "prose",
+          "source": "loudness"
+        },
+        {
+          "type": "actions",
+          "source": "close",
+          "label": "Make a tag"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/what-is-a-producer-tag/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "definition",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "not-a-name"
+        },
+        {
+          "type": "prose",
+          "source": "neighbors"
+        },
+        {
+          "type": "prose",
+          "source": "on-a-beat"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/compare/tagyourbeat/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "where-they-win",
+          "emphasis": "lead"
+        },
+        {
+          "type": "table",
+          "source": "checked-facts",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "here"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/compare/plugmytag/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "where-they-win",
+          "emphasis": "lead"
+        },
+        {
+          "type": "table",
+          "source": "checked-facts",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "here"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/methodology/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "voices",
+          "emphasis": "lead"
+        },
+        {
+          "type": "media",
+          "source": "voices"
+        },
+        {
+          "type": "prose",
+          "source": "effects"
+        },
+        {
+          "type": "actions",
+          "source": "make-one",
+          "label": "Make a tag"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "how-a-tag-is-made",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "what-it-leaves-out"
+        },
+        {
+          "type": "prose",
+          "source": "who-runs-it"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "cannot-help"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one title line over a single workbench card",
+          "source": "tool",
+          "label": "Producer Tag Generator",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "take sheet",
+          "source": "tool",
+          "label": "The workbench",
+          "capability": "producer-tag"
+        },
+        {
+          "type": "prose",
+          "source": "limits",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "prose",
+          "source": "why-here"
+        },
+        {
+          "type": "actions",
+          "source": "why-here",
+          "label": "Make a tag"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "producer-tag",
+    "title": "Producer tag",
+    "jtbd": "Turn an artist name or a custom line of at most 50 characters into a few-second English producer-tag recording, styled with one of the five named in-browser voices, and return the rendered MP3 and WAV.",
+    "inputs": [
+      {
+        "id": "name",
+        "kind": "text",
+        "label": "Artist name",
+        "placeholder": "Leo",
+        "required": true
+      },
+      {
+        "id": "line",
+        "kind": "select",
+        "label": "Line",
+        "required": true,
+        "options": [
+          {
+            "value": "on-the-beat",
+            "label": "[Name] on the beat"
+          },
+          {
+            "value": "prod-by",
+            "label": "Prod by [Name]"
+          },
+          {
+            "value": "made-this",
+            "label": "[Name] made this beat"
+          },
+          {
+            "value": "on-the-track",
+            "label": "[Name] on the track"
+          },
+          {
+            "value": "custom",
+            "label": "Write my own line"
+          }
+        ]
+      },
+      {
+        "id": "custom",
+        "kind": "text",
+        "label": "Your line",
+        "placeholder": "Up to 50 characters"
+      },
+      {
+        "id": "style",
+        "kind": "select",
+        "label": "Style",
+        "required": true,
+        "options": [
+          {
+            "value": "deep-male",
+            "label": "Deep Male"
+          },
+          {
+            "value": "whisper-female",
+            "label": "Whisper Female"
+          },
+          {
+            "value": "high-female",
+            "label": "High Female"
+          },
+          {
+            "value": "robot",
+            "label": "Robot"
+          },
+          {
+            "value": "stutter",
+            "label": "Stutter"
+          }
+        ]
+      },
+      {
+        "id": "accent",
+        "kind": "select",
+        "label": "Accent hit",
+        "options": [
+          {
+            "value": "none",
+            "label": "None"
+          },
+          {
+            "value": "kick",
+            "label": "Kick"
+          },
+          {
+            "value": "siren",
+            "label": "Siren"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Your tag"
+    },
+    "acceptance": [
+      {
+        "id": "named-line",
+        "given": {
+          "name": "Leo",
+          "line": "on-the-beat",
+          "style": "deep-male"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          },
+          {
+            "kind": "contains",
+            "value": "Leo on the beat"
+          }
+        ]
+      },
+      {
+        "id": "custom-line",
+        "given": {
+          "name": "North",
+          "line": "custom",
+          "custom": "Prod by North",
+          "style": "robot"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Prod by North"
+          }
+        ]
+      },
+      {
+        "id": "too-long",
+        "given": {
+          "name": "North",
+          "line": "custom",
+          "custom": "This custom line is deliberately longer than fifty characters"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "50 characters"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Runs entirely in this browser. Nothing is uploaded."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn an artist name or a custom line of at most 50 characters into a few-second English producer-tag recording, styled with one of the five named in-browser voices, and return the rendered MP3 and WAV."],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "329ea51bea39a0c7c3d492afa854f446da038a0aefce579242398e9c71861156",
+  "assetPlan": [
+  {
+    "path": "/images/entities/tag-140-downbeat.svg",
+    "subject": "Beat 1",
+    "purpose": "",
+    "alt": "Beat 1",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tag-140-downbeat",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tag-140-beat2.svg",
+    "subject": "Beat 2",
+    "purpose": "",
+    "alt": "Beat 2",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tag-140-beat2",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tag-140-end.svg",
+    "subject": "Bar ends",
+    "purpose": "",
+    "alt": "Bar ends",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tag-140-end",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/def-tag.svg",
+    "subject": "Producer tag",
+    "purpose": "",
+    "alt": "Producer tag",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "def-tag",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/def-drop.svg",
+    "subject": "DJ drop",
+    "purpose": "",
+    "alt": "DJ drop",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "def-drop",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/def-sample.svg",
+    "subject": "Sample",
+    "purpose": "",
+    "alt": "Sample",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "def-sample",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tyb-product.svg",
+    "subject": "Product",
+    "purpose": "",
+    "alt": "Product",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tyb-product",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tyb-trial.svg",
+    "subject": "Trial Pack",
+    "purpose": "",
+    "alt": "Trial Pack",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tyb-trial",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tyb-starter.svg",
+    "subject": "Starter Pack",
+    "purpose": "",
+    "alt": "Starter Pack",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tyb-starter",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tyb-creator.svg",
+    "subject": "Creator Pack",
+    "purpose": "",
+    "alt": "Creator Pack",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tyb-creator",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tyb-billing.svg",
+    "subject": "Billing",
+    "purpose": "",
+    "alt": "Billing",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tyb-billing",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tyb-voices.svg",
+    "subject": "Voice count",
+    "purpose": "",
+    "alt": "Voice count",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tyb-voices",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tyb-howto.svg",
+    "subject": "How-to advice",
+    "purpose": "",
+    "alt": "How-to advice",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tyb-howto",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pmt-form.svg",
+    "subject": "Form",
+    "purpose": "",
+    "alt": "Form",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pmt-form",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pmt-price.svg",
+    "subject": "Price",
+    "purpose": "",
+    "alt": "Price",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pmt-price",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pmt-run.svg",
+    "subject": "Where it runs",
+    "purpose": "",
+    "alt": "Where it runs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pmt-run",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pmt-account.svg",
+    "subject": "Account",
+    "purpose": "",
+    "alt": "Account",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pmt-account",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#16191E;--surface:#22272E;--text:#F2EDE4;--accent:#E8A317;--secondary:#8E96A3;--on-accent:#1A1408;--line:#3A4048;--radius:10px}html,body{background:var(--background);color:var(--text);font-family:var(--font)}h1,h2,h3{font-family:var(--headingFont);font-weight:650;letter-spacing:-0.015em}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius)}.ss-primary:hover{background:#F0B02A}.ss-primary:focus-visible{outline:2px solid var(--text);outline-offset:3px}.ss-primary[aria-disabled=true]{opacity:0.55}",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "producer-tag"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Make a tag",
+    "links": [
+      {
+        "label": "Generator",
+        "href": "/"
+      },
+      {
+        "label": "Tag Maker",
+        "href": "/producer-tag-maker/"
+      },
+      {
+        "label": "Free Maker",
+        "href": "/free-producer-tag-maker/"
+      }
+    ]
+  },
+  {
+    "title": "Guides",
+    "links": [
+      {
+        "label": "How to Make One",
+        "href": "/how-to-make-a-producer-tag/"
+      },
+      {
+        "label": "What It Is",
+        "href": "/what-is-a-producer-tag/"
+      },
+      {
+        "label": "Method",
+        "href": "/methodology/"
+      },
+      {
+        "label": "TagYourBeat",
+        "href": "/compare/tagyourbeat/"
+      },
+      {
+        "label": "PlugMyTag",
+        "href": "/compare/plugmytag/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent site. Not affiliated with TagYourBeat, PlugMyTag or Kokoro. Tags are rendered in your browser; a short synthetic line can sound uneven, and the file is yours to check before you use it."
+}

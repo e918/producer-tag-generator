@@ -1,0 +1,62 @@
+{
+  "title": "Producer Tag Generator: cookie notes",
+  "description": "Why this site might set a cookie, why generating a tag does not need one, and how to ask about a stored message.",
+  "h1": "Cookies",
+  "heroText": "Generating a tag does not depend on a cookie. This page lists the only reasons this site would store one.",
+  "ctas": [
+    {
+      "label": "Generate a tag",
+      "href": "/producer-tag-maker/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-a-cookie",
+      "title": "Why a cookie might be set",
+      "body": "Two narrow jobs are the only reasons a cookie would be set. Neither one is how the voices run.",
+      "items": [
+        {
+          "title": "The form post",
+          "body": "A strictly necessary cookie may tie one form submission to your browser for that post. It is not an account."
+        },
+        {
+          "title": "A closed notice",
+          "body": "If you dismiss a cookie note, the browser may remember that choice on this site so the note stays closed."
+        }
+      ]
+    },
+    {
+      "id": "no-marketing-cookie",
+      "title": "No marketing cookie",
+      "body": "This site does not drop a marketing cookie and does not sell cookie data.",
+      "items": [
+        {
+          "title": "No cross-site ads",
+          "body": "Nothing here follows you onto other sites to show ads."
+        },
+        {
+          "title": "Ask about a stored message",
+          "body": "Use the [contact form](/contact/) to ask what a stored message contains. The [privacy notes](/privacy/) say what the form keeps."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookies",
+    "description": "Cookies on Producer Tag Generator and what they are not used for.",
+    "author": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/cookies/"
+  }
+}

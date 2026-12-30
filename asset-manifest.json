@@ -1,0 +1,22 @@
+{
+  "available": [
+    "/images/entities/tag-140-downbeat.svg",
+    "/images/entities/tag-140-beat2.svg",
+    "/images/entities/tag-140-end.svg",
+    "/images/entities/def-tag.svg",
+    "/images/entities/def-drop.svg",
+    "/images/entities/def-sample.svg",
+    "/images/entities/tyb-product.svg",
+    "/images/entities/tyb-trial.svg",
+    "/images/entities/tyb-starter.svg",
+    "/images/entities/tyb-creator.svg",
+    "/images/entities/tyb-billing.svg",
+    "/images/entities/tyb-voices.svg",
+    "/images/entities/tyb-howto.svg",
+    "/images/entities/pmt-form.svg",
+    "/images/entities/pmt-price.svg",
+    "/images/entities/pmt-run.svg",
+    "/images/entities/pmt-account.svg"
+  ],
+  "missing": []
+}

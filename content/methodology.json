@@ -1,0 +1,75 @@
+{
+  "title": "Producer Tag Generator: voice style method",
+  "description": "Choose a voice style so the name stays clear, then place the tag. The notes cover fixed styles, reverb, and a 140 BPM placement.",
+  "h1": "Voice Style Method",
+  "heroText": "A clear name on the first listen is the point of the style you choose. The notes below are that choice, and the space you add after the file exists.",
+  "ctas": [
+    {
+      "label": "Generate a tag",
+      "href": "/producer-tag-maker/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "voices",
+      "title": "Voice styles",
+      "body": "A voice tag works as a short utterance, not a verse. Producer Tag Generator uses 5 fixed styles, so the words stay put and only the delivery changes.",
+      "items": [
+        {
+          "title": "Consonants over softness",
+          "body": "Keep the style where the name still cuts through a drum loop on a phone speaker. If the stamp disappears there, try another style."
+        },
+        {
+          "title": "One delivery",
+          "body": "Each take is a single delivery of the whole line. The styles do not change character in the middle of the phrase."
+        },
+        {
+          "title": "If the term is new",
+          "body": "Read [what a producer tag is](/what-is-a-producer-tag/) before you commit to a spoken credit. Then come back and pick a style."
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "Space and timing",
+      "body": "Reverb is a mix choice after you have the file, not a second voice. It puts the tag in a room so the name does not sit dry on the drums.",
+      "steps": [
+        {
+          "title": "Generate the take first",
+          "body": "Get the spoken file from the [tag maker](/producer-tag-maker/) before you add space. The style is already in that file."
+        },
+        {
+          "title": "Match the room to the beat",
+          "body": "On a dry beat, add a little room in the session. On a wet beat, leave the take dry so the name stays sharp."
+        },
+        {
+          "title": "Place it at 140 BPM",
+          "body": "On a beat at 140 BPM, start the tag on a downbeat and end the tail before the next vocal. A fuller walkthrough is in [how to make a producer tag](/how-to-make-a-producer-tag/)."
+        }
+      ]
+    },
+    {
+      "id": "make-one",
+      "title": "Generate the take",
+      "body": "Open the maker and generate once the delivery is chosen."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Voice Style Method",
+    "description": "How to choose a voice style and sit the tag in a beat.",
+    "author": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Producer Tag Generator",
+      "url": "https://site.example/"
+    },
+    "mainEntityOfPage": "https://site.example/methodology/"
+  }
+}

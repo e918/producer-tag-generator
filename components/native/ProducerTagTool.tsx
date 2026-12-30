@@ -156,7 +156,7 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
   }
 
   const working = stage === "load" || stage === "speak" || stage === "shape" || stage === "accent" || stage === "encode";
-  const state = working ? "working" : stage === "done" ? "result" : stage === "error" ? "error" : "idle";
+  const state = working ? "working" : stage === "done" ? "success" : stage === "error" ? "error" : "idle";
 
   return (
     <section className="tag-tool ss-tool" id="producer-tag-tool" aria-label={strings.generate} data-tool="producer-tag" data-capability="producer-tag" data-operation="generate" data-state={state} data-shipsite-manual-tasks="true">
@@ -183,8 +183,7 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
           />
         </div>
 
-        <div className="tag-pair">
-        <div className="tag-field">
+        <div className="tag-field tag-line">
           <label htmlFor={`${baseId}-line`}>{strings.lineFormLabel}</label>
           <select
             id={`${baseId}-line`}
@@ -207,23 +206,15 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
               id={`${baseId}-custom`}
               ref={customRef}
               data-tool-input="custom"
+              maxLength={LINE_MAX}
               value={customLine}
               onChange={(event) => setCustomLine(event.target.value)}
             />
             <p className="tag-hint">{strings.customHint}</p>
           </div>
-        ) : (
-          <input
-            id={`${baseId}-custom`}
-            ref={customRef}
-            data-tool-input="custom"
-            value={customLine}
-            hidden
-            onChange={(event) => setCustomLine(event.target.value)}
-          />
-        )}
+        ) : null}
 
-        <div className="tag-field">
+        <div className="tag-field tag-style">
           <label htmlFor={`${baseId}-style`}>{strings.styleLabel}</label>
           <select
             id={`${baseId}-style`}
@@ -239,12 +230,12 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
           </select>
         </div>
         </div>
-        </div>
 
-        <div className="tag-more" hidden={!more}>
+        <div className="tag-more">
           <button type="button" className="tag-quiet" aria-expanded={more} onClick={() => setMore((open) => !open)}>
             {more ? strings.lessOptions : strings.moreOptions}
           </button>
+          {more ? (
           <div className="tag-field">
             <label htmlFor={`${baseId}-accent`}>{strings.accentLabel}</label>
             <select
@@ -258,6 +249,7 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
               <option value="siren">{strings.accentSiren}</option>
             </select>
           </div>
+          ) : null}
         </div>
 
         <button

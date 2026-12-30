@@ -1,5 +1,4 @@
 import type { NativeRouteProps } from "./registry";
-import { Section } from "@/components/Layout";
 import { PageShell } from "./PageShell";
 import { renderCopy, SectionBody } from "./copy";
 
@@ -11,15 +10,14 @@ export function PrivacyPage(props: NativeRouteProps) {
         <h1>{content.h1}</h1>
         {content.heroText ? <p>{renderCopy(content.heroText)}</p> : null}
       </header>
-      <dl className="legal-notes">
+      <div className="legal-notes">
         {content.sections.map((section) => (
-          <div key={section.id}>
-            <Section id={section.id} title={section.title}>
-              <SectionBody section={section} />
-            </Section>
-          </div>
+          <section key={section.id} id={section.id} aria-labelledby={`${section.id}-title`}>
+            <h2 id={`${section.id}-title`}>{section.title}</h2>
+            <SectionBody section={section} />
+          </section>
         ))}
-      </dl>
+      </div>
     </PageShell>
   );
 }

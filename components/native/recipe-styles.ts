@@ -28,7 +28,9 @@ body {
 }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 560; letter-spacing: -0.02em; text-wrap: balance; line-height: 1.15; }
 p { text-wrap: pretty; }
-a { color: var(--accent); }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.16em; }
+:root { --on-accent: #1a1208; }
+a.ss-primary, button.ss-primary, .ss-primary { color: #1a1208; background: var(--accent); text-decoration: none; }
 .ss-skip {
   position: absolute;
   left: 0.6rem;
@@ -64,7 +66,7 @@ a { color: var(--accent); }
 }
 .ss-hero { padding-block: 0.35rem 0.4rem; row-gap: 0.35rem; }
 .ss-hero-tool { margin-block: 0; }
-.tag-tool { display: grid; gap: 0.55rem; }
+.tag-tool { display: grid; gap: 0.55rem; background: transparent; border-radius: 0; }
 .tag-board {
   background: var(--bg-raised);
   border-radius: var(--radius);
@@ -169,8 +171,6 @@ a { color: var(--accent); }
 }
 .page-guide main, .page-define main, .page-method main, .page-about main,
 .page-compare main, .page-legal main {
-  width: var(--content);
-  margin-inline: auto;
   padding-block: 1.4rem 3.5rem;
   display: grid;
   gap: 1.6rem;
@@ -179,6 +179,8 @@ a { color: var(--accent); }
   display: grid;
   gap: 0.55rem;
   max-width: var(--measure);
+  margin-inline: auto;
+  width: var(--content);
 }
 .guide-head h1, .define-head h1, .method-head h1, .about-head h1, .compare-head h1, .legal-head h1 {
   font-size: clamp(2rem, 4vw, 3.1rem);
@@ -201,6 +203,11 @@ a { color: var(--accent); }
   border-radius: var(--radius-sm);
   font-weight: 650;
 }
+.guide-grid, .method-split, .page-return, .cookie-main, .cookie-aside,
+.about-cols, .compare-pair, .define-stack, .legal-notes, .legal-clauses {
+  width: var(--content);
+  margin-inline: auto;
+}
 .guide-grid {
   display: grid;
   gap: 1.4rem;
@@ -220,7 +227,7 @@ a { color: var(--accent); }
   line-height: 1;
   margin-bottom: 0.3rem;
 }
-.method-split { display: grid; gap: 1.4rem; }
+.method-split { display: grid; gap: 1.4rem; width: var(--content); margin-inline: auto; }
 @media (min-width: 900px) {
   .method-split { grid-template-columns: 1.1fr 0.9fr; gap: 1.6rem; align-items: start; }
   .method-voices { max-width: 78ch; }
@@ -235,6 +242,7 @@ a { color: var(--accent); }
 }
 .compare-row { padding-block: 0.2rem; }
 .legal-notes, .legal-clauses { margin: 0; padding: 0; display: grid; gap: 1.1rem; }
+.legal-notes > .ss-section { padding-inline: 0; }
 .legal-clauses { list-style: decimal; padding-inline-start: 1.4rem; }
 .legal-notes > div, .legal-clauses > li { max-width: 72ch; }
 .page-cookies main { display: block; }

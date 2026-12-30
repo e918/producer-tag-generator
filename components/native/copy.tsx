@@ -117,6 +117,11 @@ export function CopyTable({
   );
 }
 
+/** A copy section named "tool" must not share an id or heading id with the live tool. */
+export function sectionHeadingId(sectionId: string) {
+  return sectionId === "tool" ? "section-tool" : sectionId;
+}
+
 export function SectionBody({ section }: { section: PageSection }) {
   return (
     <Fragment>

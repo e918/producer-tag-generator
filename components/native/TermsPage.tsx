@@ -1,5 +1,4 @@
 import type { NativeRouteProps } from "./registry";
-import { Section } from "@/components/Layout";
 import { PageShell } from "./PageShell";
 import { renderCopy, SectionBody } from "./copy";
 
@@ -14,9 +13,10 @@ export function TermsPage(props: NativeRouteProps) {
       <ol className="legal-clauses">
         {content.sections.map((section) => (
           <li key={section.id}>
-            <Section id={section.id} title={section.title}>
+            <section id={section.id} aria-labelledby={`${section.id}-title`}>
+              <h2 id={`${section.id}-title`}>{section.title}</h2>
               <SectionBody section={section} />
-            </Section>
+            </section>
           </li>
         ))}
       </ol>

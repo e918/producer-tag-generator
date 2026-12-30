@@ -2,8 +2,8 @@
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { UiStrings } from "@/lib/ui-strings";
-import { LINE_FORMS, LINE_MAX, NAME_MAX, spokenLine, type AccentId, type LineFormId, type StyleId } from "@/lib/tag-styles";
-import { renderTag, revokePreview, type TagResult } from "@/lib/tag-engine";
+import { LINE_FORMS, LINE_MAX, NAME_MAX, STYLES, spokenLine, type AccentId, type LineFormId, type StyleId } from "@/lib/tag-styles";
+import { LEO_LINE, renderLeoPairs, renderTag, revokePreview, type PairSide, type TagResult } from "@/lib/tag-engine";
 
 type Stage = "idle" | "load" | "speak" | "shape" | "accent" | "encode" | "done" | "error";
 
@@ -13,6 +13,7 @@ const STYLE_KEYS: { id: StyleId; key: keyof UiStrings }[] = [
   { id: "high-female", key: "styleHighFemale" },
   { id: "robot", key: "styleRobot" },
   { id: "stutter", key: "styleStutter" },
+  { id: "walkie-talkie", key: "styleWalkie" },
 ];
 
 const FORM_KEYS: { id: LineFormId; key: keyof UiStrings }[] = [
@@ -159,6 +160,7 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
   const state = working ? "working" : stage === "done" ? "success" : stage === "error" ? "error" : "idle";
 
   return (
+    <>
     <section className="tag-tool ss-tool" id="producer-tag-tool" aria-label={strings.generate} data-tool="producer-tag" data-capability="producer-tag" data-operation="generate" data-state={state} data-shipsite-manual-tasks="true">
       <form
         className="tag-board"
@@ -214,21 +216,25 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
           </div>
         ) : null}
 
-        <div className="tag-field tag-style">
-          <label htmlFor={`${baseId}-style`}>{strings.styleLabel}</label>
-          <select
-            id={`${baseId}-style`}
-            data-tool-input="style"
-            value={styleId}
-            onChange={(event) => setStyleId(event.target.value as StyleId)}
-          >
+        <fieldset className="tag-choice tag-style">
+          <legend>{strings.styleLabel}</legend>
+          <div className="tag-styles" role="radiogroup" aria-label={strings.styleLabel}>
             {STYLE_KEYS.map((style) => (
-              <option key={style.id} value={style.id}>
+              <label key={style.id} className={styleId === style.id ? "is-on" : undefined}>
+                <input
+                  type="radio"
+                  name={`${baseId}-style`}
+                  data-tool-input="style"
+                  value={style.id}
+                  checked={styleId === style.id}
+                  onChange={() => setStyleId(style.id)}
+                />
                 {strings[style.key]}
-              </option>
+              </label>
             ))}
-          </select>
-        </div>
+          </div>
+          <p className="tag-hint">{strings.stylesHint}</p>
+        </fieldset>
         </div>
 
         <div className="tag-more">
@@ -288,7 +294,8 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
       {result ? (
         <div className="tag-result" ref={resultRef} data-tool-output="tag">
           <p className="tag-result-line">{result.line}</p>
-          <p className="tag-meta">
+          <p className="tag-meta" data-tool-style={result.styleId}>
+            {strings[STYLE_KEYS.find((item) => item.id === result.styleId)?.key || "styleDeepMale"]}
             <span>{strings.duration}</span> {result.duration.toFixed(1)} {strings.seconds}
           </p>
           <audio
@@ -330,6 +337,99 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
         </div>
       ) : null}
 
+    </section>
+    <StyleComparisons strings={strings} />
+  </>
+  );
+}
+
+type Pair = { styleId: StyleId; dry: PairSide; wet: PairSide };
+
+function StyleComparisons({ strings }: { strings: UiStrings }) {
+  const [error, setError] = useState("");
+  const [pairs, setPairs] = useState<Pair[] | null>(null);
+  const [loading, setLoading] = useState("");
+  const [playing, setPlaying] = useState("");
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const loadingRef = useRef(false);
+
+  useEffect(() => () => {
+    audioRef.current?.pause();
+    pairs?.forEach((pair) => {
+      revokePreview(pair.dry.previewUrl);
+      revokePreview(pair.wet.previewUrl);
+    });
+  }, [pairs]);
+
+  async function ensurePairs() {
+    if (pairs) return pairs;
+    if (loadingRef.current) return null;
+    loadingRef.current = true;
+    setError("");
+    try {
+      const next = await renderLeoPairs();
+      setPairs(next);
+      return next;
+    } catch {
+      setError(strings.errorSpeak);
+      return null;
+    } finally {
+      loadingRef.current = false;
+    }
+  }
+
+  async function toggle(id: string) {
+    const audio = audioRef.current;
+    if (!audio) return;
+    if (playing === id) {
+      audio.pause();
+      setPlaying("");
+      return;
+    }
+    setLoading(id);
+    const ready = await ensurePairs();
+    const styleId = id.replace(/-(dry|wet)$/, "") as StyleId;
+    const pair = ready?.find((item) => item.styleId === styleId);
+    const url = id.endsWith("-wet") ? pair?.wet.previewUrl : pair?.dry.previewUrl;
+    setLoading("");
+    if (!url) return;
+    audio.onpause = null;
+    audio.src = url;
+    audio.onpause = () => setPlaying("");
+    void audio.play().then(() => setPlaying(id)).catch(() => setPlaying(""));
+  }
+
+  return (
+    <section className="tag-pairs" data-style-pairs="six" aria-label={strings.compareTitle}>
+      <h2>{strings.compareTitle}</h2>
+      <p>{strings.compareLead}</p>
+      <audio
+        ref={audioRef}
+        preload="none"
+        onEnded={() => setPlaying("")}
+      />
+      <ul className="tag-pair-list">
+        {STYLES.map((style) => {
+          const label = strings[STYLE_KEYS.find((item) => item.id === style.id)?.key || "styleDeepMale"];
+          const dryId = `${style.id}-dry`;
+          const wetId = `${style.id}-wet`;
+          return (
+            <li key={style.id} data-style-pair={style.id}>
+              <p>{label}</p>
+              <p className="tag-pair-line">{LEO_LINE}</p>
+              <div className="tag-pair-plays">
+                <button type="button" aria-pressed={playing === dryId} onClick={() => void toggle(dryId)} disabled={loading === dryId}>
+                  {playing === dryId ? strings.pause : loading === dryId ? strings.compareBusy : strings.play} {strings.compareDry}
+                </button>
+                <button type="button" aria-pressed={playing === wetId} onClick={() => void toggle(wetId)} disabled={loading === wetId}>
+                  {playing === wetId ? strings.pause : loading === wetId ? strings.compareBusy : strings.play} {strings.compareWet}
+                </button>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+      {error ? <p role="alert">{error}</p> : null}
     </section>
   );
 }

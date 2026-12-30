@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Free Maker",
-      "body": "Type the line, pick one of five styles, and download the take. The page does not count generations, and it does not hold a file after you leave. Generate the tag, Download MP3, and Download WAV stay available without an account."
+      "body": "Type the line, pick one of six styles, and download the take. The page does not count generations, and it does not hold a file after you leave. Generate the tag, Download MP3, and Download WAV stay available without an account."
     },
     {
       "id": "free-use",
@@ -36,7 +36,7 @@
         },
         {
           "title": "Commercial use of your line",
-          "body": "You may use the recording of your own line on beats you sell. The five styles are not a license to imitate a named person."
+          "body": "You may use the recording of your own line on beats you sell. The six styles are not a license to imitate a named person."
         }
       ]
     },
@@ -71,7 +71,7 @@
     },
     {
       "question": "Does free include a custom voice from my recording?",
-      "answer": "No. Free covers the five built-in styles and your typed line. Uploading a voice to copy is outside this trial."
+      "answer": "No. Free covers the six built-in styles and your typed line. Uploading a voice to copy is outside this trial."
     }
   ],
   "schema": {
@@ -121,7 +121,7 @@
             "name": "Does free include a custom voice from my recording?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Free covers the five built-in voices and your typed line."
+              "text": "No. Free covers the six built-in styles and your typed line."
             }
           }
         ]

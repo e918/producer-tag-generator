@@ -84,9 +84,16 @@ async function driveTool(page, label) {
   note(controls, `${label}-custom`, (await custom.inputValue()) === "Leo on the beat", await custom.inputValue());
   await selectValue(page, root, "line", "on-the-beat");
 
-  for (const style of ["whisper-female", "high-female", "robot", "stutter", "deep-male"]) {
-    await selectValue(page, root, "style", style);
+  const styleInputs = root.locator("[data-tool-input='style']");
+  const styleCount = await styleInputs.count();
+  note(controls, `${label}-six-styles`, styleCount === 6, String(styleCount));
+  for (const style of ["whisper-female", "high-female", "robot", "stutter", "walkie-talkie", "deep-male"]) {
+    const radio = root.locator(`[data-tool-input='style'][value='${style}']`);
+    await radio.check();
+    note(controls, `${label}-style-${style}`, await radio.isChecked(), style);
   }
+  const pairCount = await page.locator("[data-style-pair]").count();
+  note(controls, `${label}-six-pairs`, pairCount === 6, String(pairCount));
 
   const state = await generateAndWait(page, root, 180000);
   const output = ((await root.locator("[data-tool-output]").first().textContent()) || "").trim();

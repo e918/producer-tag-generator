@@ -14,11 +14,11 @@
     {
       "id": "voices",
       "title": "Voice styles",
-      "body": "A voice tag works as a short utterance, not a verse. Producer Tag Generator uses 5 fixed styles, spoken by Kokoro-82M in the browser, so the words stay put and only the delivery changes.",
+      "body": "A voice tag works as a short utterance, not a verse. Producer Tag Generator uses 6 fixed styles, spoken by Kokoro-82M in the browser, so the words stay put and only the delivery changes.",
       "items": [
         {
           "title": "Consonants over softness",
-          "body": "Deep Male, Whisper Female, High Female, Robot, and Stutter each keep the name readable on a phone speaker. If the stamp disappears there, try another style."
+          "body": "Deep Male, Whisper Female, High Female, Robot, Stutter, and Walkie-Talkie each keep the name readable on a phone speaker. If the stamp disappears there, try another style."
         },
         {
           "title": "One delivery",
@@ -52,7 +52,7 @@
     {
       "id": "make-one",
       "title": "Generate the take",
-      "body": "Open the maker, pick one of the five styles, and press Generate the tag once the delivery is chosen."
+      "body": "Open the maker, pick one of the six styles, and press Generate the tag once the delivery is chosen."
     }
   ],
   "schema": {
@@ -74,8 +74,8 @@
   },
   "faq": [
     {
-      "question": "Are the five styles a cloned voice?",
-      "answer": "No. They are fixed Kokoro-82M deliveries: Deep Male, Whisper Female, High Female, Robot, and Stutter. The page will not copy a person from a recording."
+      "question": "Are the six styles a cloned voice?",
+      "answer": "No. They are fixed Kokoro-82M deliveries: Deep Male, Whisper Female, High Female, Robot, Stutter, and Walkie-Talkie. The page will not copy a person from a recording."
     },
     {
       "question": "Is the reverb already in the download?",

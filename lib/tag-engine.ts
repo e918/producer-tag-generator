@@ -1,9 +1,9 @@
 // In-browser producer tag: Kokoro 82M speaks the line, Web Audio shapes one of
-// five styles, then the buffer is encoded to WAV and MP3. The model is fetched
+// six styles, then the buffer is encoded to WAV and MP3. The model is fetched
 // from Hugging Face the first time a visitor generates (about 88 MB) and cached
 // by the browser. Nothing is uploaded.
 
-import { styleById, spokenLine, BEAT_SECONDS, type AccentId, type LineFormId, type StyleId, type StyleSpec } from "./tag-styles";
+import { styleById, spokenLine, STYLES, BEAT_SECONDS, type AccentId, type LineFormId, type StyleId, type StyleSpec } from "./tag-styles";
 
 export const MODEL_ID = "onnx-community/Kokoro-82M-v1.0-ONNX";
 export const MODEL_DTYPE = "q8" as const;
@@ -181,16 +181,35 @@ async function renderStyle(speech: Float32Array, rate: number, style: StyleSpec,
   dry.connect(context.destination);
 
   if (style.delayEchoes > 0 && style.delayBeats > 0) {
-    const delay = context.createDelay(2);
-    delay.delayTime.value = style.delayBeats * BEAT_SECONDS;
-    const feedback = context.createGain();
-    feedback.gain.value = style.delayFeedback;
+    const seconds = style.delayBeats * BEAT_SECONDS;
     const delayOut = context.createGain();
     delayOut.gain.value = 0.55;
-    voiceGain.connect(delay);
-    delay.connect(feedback);
-    feedback.connect(delay);
-    delay.connect(delayOut);
+    if (style.delayPingPong) {
+      // Stereo alternating delay, finite: echo n swaps channel and stops at delayEchoes.
+      // Walkie-Talkie is 0.5 beats, feedback 0.35, 3 echoes, no reverb.
+      const echoes = Math.max(1, Math.round(style.delayEchoes));
+      for (let echo = 1; echo <= echoes; echo += 1) {
+        const tap = context.createDelay(2);
+        tap.delayTime.value = seconds * echo;
+        const tapGain = context.createGain();
+        tapGain.gain.value = Math.pow(style.delayFeedback, echo);
+        const pan = context.createStereoPanner();
+        pan.pan.value = echo % 2 === 1 ? 1 : -1;
+        voiceGain.connect(tap);
+        tap.connect(tapGain);
+        tapGain.connect(pan);
+        pan.connect(delayOut);
+      }
+    } else {
+      const delay = context.createDelay(2);
+      delay.delayTime.value = seconds;
+      const feedback = context.createGain();
+      feedback.gain.value = style.delayFeedback;
+      voiceGain.connect(delay);
+      delay.connect(feedback);
+      feedback.connect(delay);
+      delay.connect(delayOut);
+    }
     delayOut.connect(dry);
   }
 
@@ -336,4 +355,59 @@ export async function renderTag(request: TagRequest, onProgress?: ProgressFn): P
 
 export function revokePreview(url: string | null): void {
   if (url) URL.revokeObjectURL(url);
+}
+
+export const LEO_LINE = "Leo on the beat";
+export const LEO_VOICE = "bm_george";
+export const LEO_SPEED = 1;
+
+export type PairSide = { previewUrl: string; duration: number };
+
+/** One Kokoro take of the fictional Leo line, then each style's wet chain on that same take. */
+export async function renderLeoPairs(
+  onProgress?: (done: number, total: number) => void,
+): Promise<{ styleId: StyleId; dry: PairSide; wet: PairSide }[]> {
+  const voice = await loadVoice();
+  const spoken = await voice.generate(LEO_LINE, { voice: LEO_VOICE, speed: LEO_SPEED });
+  // One dry reference: the same Kokoro take, lightly shaped once, shared by every pair.
+  const dryStyle = drySpec(STYLES[0]);
+  const dryBuffer = await renderStyle(spoken.audio, spoken.sampling_rate, dryStyle, "none");
+  const dryUrl = URL.createObjectURL(encodeWav(dryBuffer));
+  const dry: PairSide = { previewUrl: dryUrl, duration: dryBuffer.duration };
+  const pairs: { styleId: StyleId; dry: PairSide; wet: PairSide }[] = [];
+  const total = STYLES.length;
+  for (let index = 0; index < total; index += 1) {
+    const style = STYLES[index];
+    const wetBuffer = await renderStyle(spoken.audio, spoken.sampling_rate, style, "none");
+    pairs.push({
+      styleId: style.id,
+      dry,
+      wet: { previewUrl: URL.createObjectURL(encodeWav(wetBuffer)), duration: wetBuffer.duration },
+    });
+    onProgress?.(index + 1, total);
+  }
+  return pairs;
+}
+
+function drySpec(style: StyleSpec): StyleSpec {
+  return {
+    ...style,
+    highpassHz: 0,
+    lowpassHz: 0,
+    presenceDb: 0,
+    gain: 1,
+    bitCrush: 0,
+    bitMix: 0,
+    frameHold: 0,
+    compressionRatio: 1,
+    makeupDb: 0,
+    delayBeats: 0,
+    delayFeedback: 0,
+    delayEchoes: 0,
+    delayPingPong: false,
+    reverbTail: 0,
+    reverbMix: 0,
+    stutter: false,
+    pitch: 1,
+  };
 }

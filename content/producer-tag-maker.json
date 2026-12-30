@@ -1,6 +1,6 @@
 {
   "title": "Producer Tag Maker for a beat drop",
-  "description": "Producer Tag Maker speaks a short English line for the front of a beat. Five voices, a listen on the page, then MP3 and WAV. No sign-in.",
+  "description": "Producer Tag Maker speaks a short English line for the front of a beat. Six styles, a listen on the page, then MP3 and WAV. No sign-in.",
   "h1": "Tag Maker for a beat drop",
   "heroText": "This producer tag maker is the same browser tool, opened for the drop you put on a beat. Type the line, pick a voice, listen, and keep the files. It does not build the beat.",
   "ctas": [
@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Tag Maker",
-      "body": "The line is already aimed at a beat drop: a short English phrase a listener can catch in the first bars. Choose one of the five styles and keep the take that fits the beat."
+      "body": "The line is already aimed at a beat drop: a short English phrase a listener can catch in the first bars. Choose one of the six styles and keep the take that fits the beat."
     },
     {
       "id": "maker-angle",

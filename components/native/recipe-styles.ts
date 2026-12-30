@@ -117,7 +117,24 @@ a.ss-primary, button.ss-primary, .ss-primary { color: #1a1208; background: var(-
   cursor: pointer;
 }
 .tag-chips label.is-on, .tag-styles label.is-on { background: var(--accent); color: var(--accent-ink); }
-.tag-chips input, .tag-styles input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.tag-pairs { display: grid; gap: 0.7rem; margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.tag-pairs h2 { font-family: var(--font-display); font-size: 1.7rem; margin: 0; }
+.tag-pair-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
+.tag-pair-list li { display: grid; gap: 0.35rem; padding: 0.75rem; background: #2a211a; border-radius: var(--radius); }
+.tag-pair-list p { margin: 0; }
+.tag-pair-line { color: var(--ink-soft); }
+.tag-pair-plays { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.tag-pair-plays button { min-height: 44px; border: 0; border-radius: 999px; background: #120f0c; color: var(--ink); font: inherit; cursor: pointer; padding: 0.35rem 0.75rem; }
+.tag-pair-plays button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+@media (max-width: 800px) { .tag-pair-list { grid-template-columns: 1fr; } }
+.tag-chips label, .tag-styles label { gap: 0.4rem; }
+.tag-chips input, .tag-styles input {
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0;
+  accent-color: var(--accent-ink);
+  cursor: pointer;
+}
 .tag-go, .tag-play, .tag-file, button[data-shipsite-retry-config] {
   min-height: 48px;
   border: 0;

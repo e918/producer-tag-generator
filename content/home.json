@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Make the tag",
-      "body": "Type the artist name, or switch to Custom line and type up to 50 characters. The four built-in lines are [Name] on the beat, Prod by [Name], [Name] made this beat, and [Name] on the track. Pick one of five styles, press Generate the tag, then play the take before you download."
+      "body": "Type the artist name, or switch to Custom line and type up to 50 characters. The four built-in lines are [Name] on the beat, Prod by [Name], [Name] made this beat, and [Name] on the track. Pick one of six styles, press Generate the tag, then play the take before you download."
     },
     {
       "id": "limits",
@@ -27,8 +27,8 @@
       "body": "The result is one short English line, spoken in the browser and encoded as MP3 and WAV. It is not a session, a mix, or a cloned voice.",
       "items": [
         {
-          "title": "Five styles, no cloning",
-          "body": "Deep Male, Whisper Female, High Female, Robot, and Stutter are the whole set, spoken by Kokoro-82M. The page will not copy a person from a recording you upload."
+          "title": "Six styles, no cloning",
+          "body": "Deep Male, Whisper Female, High Female, Robot, Stutter, and Walkie-Talkie are the whole set, spoken by Kokoro-82M. The page will not copy a person from a recording you upload."
         },
         {
           "title": "No beat and no timeline",

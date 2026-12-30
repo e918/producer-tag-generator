@@ -1,10 +1,12 @@
 // Style numbers from the plan's make.py notes (prd section 2, item 4).
 // Speed and pitch are multipliers. Delay is counted in beats at 140 BPM
 // (one beat is about 429 ms). Reverb is tail length in seconds, then mix.
-// The sixth style never arrived, so it is not invented. Stutter's delay and
-// reverb never arrived either: both stay at zero and the page says so.
+// Stutter's delay and reverb never arrived: both stay at zero and the page says so.
+// Walkie-Talkie is the sixth style, specified by the owner: bm_george, speed 1.00,
+// 500 Hz high-pass, 2800 Hz low-pass, +6 dB, 7-bit crush mixed at 40%, compression
+// 8:1, makeup 3, 0.5-beat alternating delay, feedback 0.35, 3 echoes, no reverb.
 
-export type StyleId = "deep-male" | "whisper-female" | "high-female" | "robot" | "stutter";
+export type StyleId = "deep-male" | "whisper-female" | "high-female" | "robot" | "stutter" | "walkie-talkie";
 export type AccentId = "none" | "kick" | "siren";
 export type LineFormId = "on-the-beat" | "prod-by" | "made-this" | "on-the-track" | "custom";
 
@@ -34,6 +36,8 @@ export type StyleSpec = {
   delayBeats: number;
   delayFeedback: number;
   delayEchoes: number;
+  /** Stereo alternating taps. The other styles stay mono-tap. */
+  delayPingPong: boolean;
   /** 0 with reverbMix 0 means the plan left reverb unset. */
   reverbTail: number;
   reverbMix: number;
@@ -64,6 +68,7 @@ export const STYLES: StyleSpec[] = [
     delayBeats: 0.75,
     delayFeedback: 0.4,
     delayEchoes: 3,
+    delayPingPong: false,
     reverbTail: 1.8,
     reverbMix: 0.35,
     stutter: false,
@@ -87,6 +92,7 @@ export const STYLES: StyleSpec[] = [
     delayBeats: 1,
     delayFeedback: 0.45,
     delayEchoes: 4,
+    delayPingPong: false,
     reverbTail: 2.4,
     reverbMix: 0.45,
     stutter: false,
@@ -110,6 +116,7 @@ export const STYLES: StyleSpec[] = [
     delayBeats: 0.5,
     delayFeedback: 0.5,
     delayEchoes: 4,
+    delayPingPong: false,
     reverbTail: 1.2,
     reverbMix: 0.25,
     stutter: false,
@@ -133,6 +140,7 @@ export const STYLES: StyleSpec[] = [
     delayBeats: 0.75,
     delayFeedback: 0.35,
     delayEchoes: 2,
+    delayPingPong: false,
     reverbTail: 0.8,
     reverbMix: 0.2,
     stutter: false,
@@ -156,10 +164,35 @@ export const STYLES: StyleSpec[] = [
     delayBeats: 0,
     delayFeedback: 0,
     delayEchoes: 0,
+    delayPingPong: false,
     reverbTail: 0,
     reverbMix: 0,
     stutter: true,
     spaceUnset: true,
+  },
+  {
+    id: "walkie-talkie",
+    voice: "bm_george",
+    speed: 1,
+    pitch: 1,
+    highpassHz: 500,
+    lowpassHz: 2800,
+    presenceDb: 0,
+    presenceHz: 0,
+    gain: Math.pow(10, 6 / 20),
+    bitCrush: 7,
+    bitMix: 0.4,
+    frameHold: 0,
+    compressionRatio: 8,
+    makeupDb: 3,
+    delayBeats: 0.5,
+    delayFeedback: 0.35,
+    delayEchoes: 3,
+    delayPingPong: true,
+    reverbTail: 0,
+    reverbMix: 0,
+    stutter: false,
+    spaceUnset: false,
   },
 ];
 

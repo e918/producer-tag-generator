@@ -73,7 +73,7 @@
         },
         {
           "title": "Pick one style",
-          "body": "Five named English styles are the whole set: Deep Male, Whisper Female, High Female, Robot, and Stutter, spoken by Kokoro-82M in the browser. None of them copies a real producer."
+          "body": "Six named English styles are the whole set: Deep Male, Whisper Female, High Female, Robot, Stutter, and Walkie-Talkie, spoken by Kokoro-82M in the browser. None of them copies a real producer."
         },
         {
           "title": "Listen, then download",
@@ -210,7 +210,7 @@
     },
     {
       "question": "What if the generated voice sounds flat?",
-      "answer": "Pick another of the five styles and shorten the line. Space, level, and the bar you choose are still your mix. The generator does not add a beat or a finished radio drop."
+      "answer": "Pick another of the six styles and shorten the line. Space, level, and the bar you choose are still your mix. The generator does not add a beat or a finished radio drop."
     },
     {
       "question": "Do I need a studio microphone?",
@@ -265,7 +265,7 @@
             "name": "What if the generated voice sounds flat?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pick another of the five voices and shorten the line. Space and level are still your mix."
+              "text": "Pick another of the six styles and shorten the line. Space and level are still your mix."
             }
           },
           {

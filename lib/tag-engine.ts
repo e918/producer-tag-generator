@@ -40,9 +40,7 @@ const LOAD_IDLE_MS = 90_000;
 
 type WasmThreadEnv = { numThreads?: number; proxy?: boolean };
 
-declare module "onnxruntime-web" {
-  export const env: { wasm?: WasmThreadEnv };
-}
+type OrtModule = { env?: { wasm?: WasmThreadEnv } };
 
 function asLoadError(error: unknown): Error {
   if (error instanceof Error && /load/i.test(error.message)) return error;
@@ -72,7 +70,7 @@ function pinWasmOnce(): Promise<void> {
       pinSingleThread(env.wasm);
       pinSingleThread(env.backends?.onnx?.wasm);
       try {
-        const ort = await import("onnxruntime-web");
+        const ort = (await import("onnxruntime-web")) as OrtModule;
         pinSingleThread(ort.env?.wasm);
       } catch {
         // Package not resolvable from this bundle; transformers backends.onnx.wasm is already pinned.

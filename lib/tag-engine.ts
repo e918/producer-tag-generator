@@ -36,21 +36,102 @@ type KokoroInstance = {
 
 let kokoroPromise: Promise<KokoroInstance> | null = null;
 
+const LOAD_IDLE_MS = 90_000;
+
+type WasmThreadEnv = { numThreads?: number; proxy?: boolean };
+
+declare module "onnxruntime-web" {
+  export const env: { wasm?: WasmThreadEnv };
+}
+
+function asLoadError(error: unknown): Error {
+  if (error instanceof Error && /load/i.test(error.message)) return error;
+  const message = error instanceof Error ? error.message : String(error);
+  return new Error(message ? `load failed: ${message}` : "load failed");
+}
+
+function pinSingleThread(wasm: WasmThreadEnv | undefined | null): void {
+  if (!wasm) return;
+  wasm.numThreads = 1;
+  wasm.proxy = false;
+}
+
+let wasmPinned: Promise<void> | null = null;
+
+type TransformersEnv = {
+  wasm?: WasmThreadEnv;
+  backends?: { onnx?: { wasm?: WasmThreadEnv } };
+};
+
+/** Once, before the first Kokoro import: WASM must not wait on SharedArrayBuffer workers. */
+function pinWasmOnce(): Promise<void> {
+  if (!wasmPinned) {
+    wasmPinned = (async () => {
+      const transformers = await import("@huggingface/transformers");
+      const env = transformers.env as TransformersEnv;
+      pinSingleThread(env.wasm);
+      pinSingleThread(env.backends?.onnx?.wasm);
+      try {
+        const ort = await import("onnxruntime-web");
+        pinSingleThread(ort.env?.wasm);
+      } catch {
+        // Package not resolvable from this bundle; transformers backends.onnx.wasm is already pinned.
+      }
+    })().catch((error) => {
+      wasmPinned = null;
+      throw asLoadError(error);
+    });
+  }
+  return wasmPinned;
+}
+
+function idleRace<T>(work: (touch: () => void) => Promise<T>, idleMs: number): Promise<T> {
+  return new Promise((resolve, reject) => {
+    let settled = false;
+    let timer: ReturnType<typeof setTimeout>;
+    const fail = (error: unknown) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      reject(asLoadError(error));
+    };
+    const arm = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => fail(new Error("load timed out")), idleMs);
+    };
+    arm();
+    work(arm).then(
+      (value) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        resolve(value);
+      },
+      fail,
+    );
+  });
+}
+
 export function loadVoice(onProgress?: (fraction: number) => void): Promise<KokoroInstance> {
   if (!kokoroPromise) {
     kokoroPromise = (async () => {
+      await pinWasmOnce();
       const mod: KokoroModule = await import("kokoro-js");
-      const tts = await mod.KokoroTTS.from_pretrained(MODEL_ID, {
-        dtype: MODEL_DTYPE,
-        device: "wasm",
-        progress_callback: (info: { status?: string; progress?: number }) => {
-          if (typeof info?.progress === "number") onProgress?.(Math.max(0, Math.min(1, info.progress)));
-        },
-      });
+      const tts = await idleRace(
+        (touch) => mod.KokoroTTS.from_pretrained(MODEL_ID, {
+          dtype: MODEL_DTYPE,
+          device: "wasm",
+          progress_callback: (info: { status?: string; progress?: number }) => {
+            touch();
+            if (typeof info?.progress === "number") onProgress?.(Math.max(0, Math.min(1, info.progress)));
+          },
+        }),
+        LOAD_IDLE_MS,
+      );
       return tts as unknown as KokoroInstance;
     })().catch((error) => {
       kokoroPromise = null;
-      throw error;
+      throw asLoadError(error);
     });
   }
   return kokoroPromise;

@@ -22,4 +22,4 @@ _(none yet)_
 - 2026-12-30 · Home first screen was not rendered: the owner's Cloudflare browser allowance was already spent, so render_draft cannot run until that allowance resets. — why: render_draft returned owner_browser_unavailable:daily_allowance_spent. The draft exists with empty, working, success, playing (Pause) and error states, but no measured screenshots. (from run_4d1ffa2a-9ee-design)
 
 ## Lessons
-_(none yet)_
+- 2026-12-30 · Kokoro single-thread pin must set env.backends.onnx.wasm (numThreads=1, proxy=false), not only a top-level env.wasm that transformers 3.5.1 does not export. — why: transformers 3.5.1 env.d.ts exposes wasm under backends.onnx. A pin on env.wasm alone leaves ONNX waiting on SharedArrayBuffer. (from run_c9aa3741-0a0)

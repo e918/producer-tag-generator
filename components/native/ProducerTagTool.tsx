@@ -368,10 +368,17 @@ function StyleComparisons({ strings }: { strings: UiStrings }) {
     setError("");
     try {
       const next = await renderLeoPairs();
+      const usable = next?.length && next.every((pair) => pair.dry.previewUrl && pair.wet.previewUrl);
+      if (!usable) {
+        setError(strings.errorSpeak);
+        return null;
+      }
       setPairs(next);
       return next;
-    } catch {
-      setError(strings.errorSpeak);
+    } catch (caught) {
+      const detail = caught instanceof Error ? `${caught.name}: ${caught.message}` : String(caught);
+      const loadFailed = /load|fetch|network|onnx|wasm|backend|ort/i.test(detail);
+      setError(loadFailed ? strings.errorLoad : strings.errorSpeak);
       return null;
     } finally {
       loadingRef.current = false;
@@ -392,7 +399,10 @@ function StyleComparisons({ strings }: { strings: UiStrings }) {
     const pair = ready?.find((item) => item.styleId === styleId);
     const url = id.endsWith("-wet") ? pair?.wet.previewUrl : pair?.dry.previewUrl;
     setLoading("");
-    if (!url) return;
+    if (!url) {
+      setError((current) => current || strings.errorSpeak);
+      return;
+    }
     audio.onpause = null;
     audio.src = url;
     audio.onpause = () => setPlaying("");

@@ -1,54 +1,102 @@
 // The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// Page copy lives in content/*.json. Tool labels, states, errors and aria-labels
+// come from here. A client component never writes a sentence inline and never
+// imports lib/site-config.
 
-/** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  skip: "Skip to content",
+  menuOpen: "Open menu",
+  menuClose: "Close menu",
+  nameLabel: "Artist name",
+  nameHint: "The name spoken in the tag. Up to 40 characters.",
+  lineFormLabel: "Line",
+  lineFormOnBeat: "[Name] on the beat",
+  lineFormProdBy: "Prod by [Name]",
+  lineFormMade: "[Name] made this beat",
+  lineFormTrack: "[Name] on the track",
+  lineFormCustom: "Custom line",
+  customLabel: "Custom line",
+  customHint: "Write the whole line yourself. Up to 50 characters.",
+  styleLabel: "Style",
+  styleDeepMale: "Deep Male",
+  styleWhisperFemale: "Whisper Female",
+  styleHighFemale: "High Female",
+  styleRobot: "Robot",
+  styleStutter: "Stutter",
+  accentLabel: "Accent",
+  accentNone: "None",
+  accentKick: "Kick",
+  accentSiren: "Siren",
+  moreOptions: "More options",
+  lessOptions: "Fewer options",
+  generate: "Generate tag",
+  generateNeedName: "Type an artist name",
+  generateNeedLine: "Write a custom line",
+  workingLoad: "Loading the voice model",
+  workingSpeak: "Speaking the line",
+  workingShape: "Shaping the style",
+  workingAccent: "Adding the accent",
+  workingEncode: "Encoding the file",
+  modelSize: "About 88 MB the first time, then kept on this device.",
+  resultLabel: "Your tag",
+  play: "Play",
+  pause: "Pause",
+  seek: "Seek",
+  downloadWav: "Download WAV",
+  downloadMp3: "Download MP3",
+  again: "Make another",
+  duration: "Length",
+  seconds: "seconds",
+  sampleTitle: "Sample: Leo, Deep Male, on the beat",
+  sampleNote: "A synthetic example. Press it to hear Leo, then edit the name and generate your own.",
+  sampleHear: "Hear the Leo sample",
+  sampleUse: "Use this sample",
+  sampleUndo: "Undo sample",
+  samplePlaying: "Sample playing",
+  errorEmpty: "Type a name or a line first.",
+  errorLong: "Keep the line to 50 characters.",
+  errorLoad: "The voice model did not load. Check your connection and try again.",
+  errorSpeak: "The line could not be spoken. Try a shorter line.",
+  errorEncode: "The file could not be encoded. Try again.",
+  retry: "Try again",
+  contactEmail: "Email",
+  contactMessage: "Message",
+  contactSend: "Send message",
+  contactSending: "Sending",
+  contactSent: "Message stored. The owner reads it and replies by email.",
+  contactFailed: "The message was not stored. Try again in a moment.",
+  contactNeedEmail: "Add an email so the owner can reply.",
+  contactNeedMessage: "Write a message first.",
+  freeLine: "Free in your browser. No sign-in. WAV and MP3.",
+  stylesHint: "Five styles. Pick one, then generate.",
+  backToTool: "Generate a tag",
+  navGuides: "Guides",
+  footerCredit: "Built with ShipSite",
+  faqTitle: "Questions",
+  contactName: "Name",
+  contactStored: "Message stored. A reply comes to the email you gave.",
+  contactTitle: "Write to the owner",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
 export type UiStrings = Record<UiStringKey, string>;
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+const translations: Record<string, Partial<UiStrings>> = {};
 
-/** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
   const code = (language || "").trim().toLowerCase();
   const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
 export function formatMessage(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
 }
 
-/** A number as this language writes it (1,234.5 or 1.234,5). */
 export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
   return new Intl.NumberFormat(language || "en", options).format(value);
 }
 
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
 export function formatPrice(amount: number, currency: string, language: string): string {
   return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
 }

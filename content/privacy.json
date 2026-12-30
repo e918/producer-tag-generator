@@ -45,6 +45,11 @@
       "id": "not-sold",
       "title": "Not sold",
       "body": "The owner reads contact messages to answer them. They are not sold to a data broker and not used to build an ad profile of people who generate tags."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (success or failure, duration, output size) so the operator can see whether the tool works. The recording, the name you typed, and the line are never sent."
     }
   ],
   "schema": {

@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { existsSync, readFileSync } from "node:fs";
+import path from "node:path";
 
 // Only publish route availability to the client. A site may sell in its
 // editor without exporting a /pricing/ page. Recompute on every build.
@@ -29,6 +30,22 @@ const nextConfig: NextConfig = {
   },
   images: {
     unoptimized: true,
+  },
+  webpack: (config) => {
+    config.resolve.alias = {
+      ...(config.resolve.alias ?? {}),
+      "onnxruntime-node": false,
+      // The package default is the Node build (fs, onnxruntime-node). The page
+      // must load the browser bundle, which speaks through WASM.
+      "kokoro-js": path.join(process.cwd(), "node_modules/kokoro-js/dist/kokoro.web.js"),
+    };
+    config.resolve.fallback = {
+      ...(config.resolve.fallback ?? {}),
+      fs: false,
+      path: false,
+      crypto: false,
+    };
+    return config;
   },
 };
 

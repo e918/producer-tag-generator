@@ -1,62 +1,25 @@
 {
-  "title": "Producer Tag Generator: cookie notes",
-  "description": "Why this site might set a cookie, why generating a tag does not need one, and how to ask about a stored message.",
-  "h1": "Cookies",
-  "heroText": "Generating a tag does not depend on a cookie. This page lists the only reasons this site would store one.",
-  "ctas": [
-    {
-      "label": "Generate a tag",
-      "href": "/producer-tag-maker/",
-      "primary": false
-    }
-  ],
+  "title": "Cookie Policy — Producer Tag Generator",
+  "description": "Cookie Policy for Producer Tag Generator: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Producer Tag Generator. Practices change only after this page is updated.",
+  "ctas": [],
   "sections": [
     {
-      "id": "why-a-cookie",
-      "title": "Why a cookie might be set",
-      "body": "Two narrow jobs are the only reasons a cookie would be set. Neither one is how the voices run.",
-      "items": [
-        {
-          "title": "The form post",
-          "body": "A strictly necessary cookie may tie one form submission to your browser for that post. It is not an account."
-        },
-        {
-          "title": "A closed notice",
-          "body": "If you dismiss a cookie note, the browser may remember that choice on this site so the note stays closed."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "no-marketing-cookie",
-      "title": "No marketing cookie",
-      "body": "This site does not drop a marketing cookie and does not sell cookie data.",
-      "items": [
-        {
-          "title": "No cross-site ads",
-          "body": "Nothing here follows you onto other sites to show ads."
-        },
-        {
-          "title": "Ask about a stored message",
-          "body": "Use the [contact form](/contact/) to ask what a stored message contains. The [privacy notes](/privacy/) say what the form keeps."
-        }
-      ]
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookies",
-    "description": "Cookies on Producer Tag Generator and what they are not used for.",
-    "author": {
-      "@type": "Organization",
-      "name": "Producer Tag Generator",
-      "url": "https://site.example/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Producer Tag Generator",
-      "url": "https://site.example/"
-    },
-    "mainEntityOfPage": "https://site.example/cookies/"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-30"
   }
 }

@@ -196,10 +196,20 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const url = new URL(request.url);
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+    if (url.pathname.replace(/\/+$/, "") === "/api/auth/config" && request.method === "GET") {
+      return Response.json({ sign_in_ready: false, unified_broker: false }, { status: 200, headers: { "Cache-Control": "no-store" } });
+    }
+    if (url.pathname === "/api/contact" && request.method === "POST") return contactResponse(request, env);
+    if (url.pathname.startsWith("/api/")) return Response.json({ error: "not_found" }, { status: 404, headers: { "Cache-Control": "no-store" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
@@ -222,7 +232,12 @@ export default {
     else headers.delete("X-Frame-Options");
     headers.set("Referrer-Policy", referrerPolicyFor(request.url));
     headers.set("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
-    if (env.CF_VERSION_METADATA?.id) headers.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
+    if (env.CF_VERSION_METADATA?.id && (preview || url.hostname.endsWith(".workers.dev"))) {
+      headers.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
+    }
+    // Trial pages on the free workers.dev host stay out of search indexes.
+    // A later custom domain must not inherit that mark.
+    if (preview || url.hostname.endsWith(".workers.dev")) headers.set("X-Robots-Tag", "noindex, nofollow");
     const enforceScriptSrc = String(env.CSP_SCRIPT_SRC ?? "").toLowerCase() === "enforce";
     if (enforceScriptSrc && (headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")) {
       const manifest = await loadCspManifest(env, request.url);
@@ -247,3 +262,32 @@ export default {
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
+
+function contactId() {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  return `msg_${[...bytes].map((b) => b.toString(16).padStart(2, "0")).join("")}`;
+}
+
+async function contactResponse(request, env) {
+  const headers = { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" };
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ ok: false, error: "invalid" }, { status: 400, headers });
+  }
+  const email = String(body?.email ?? "").trim();
+  const message = String(body?.message ?? "").trim();
+  const name = String(body?.name ?? "").trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 2 || message.length > 4000) {
+    return Response.json({ ok: false, error: "invalid" }, { status: 400, headers });
+  }
+  if (!env.DB) return Response.json({ ok: false, error: "unavailable" }, { status: 503, headers });
+  const id = contactId();
+  const payload = JSON.stringify({ name, email, message });
+  await env.DB.prepare(
+    "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)",
+  ).bind(id, "/contact/", payload, new Date().toISOString()).run();
+  return Response.json({ ok: true, id }, { status: 200, headers });
+}

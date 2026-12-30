@@ -159,7 +159,7 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
   const state = working ? "working" : stage === "done" ? "result" : stage === "error" ? "error" : "idle";
 
   return (
-    <section className="tag-tool ss-tool" id="tool" aria-label={strings.generate} data-capability="producer-tag" data-operation="generate" data-state={state} data-shipsite-manual-tasks="true">
+    <section className="tag-tool ss-tool" id="producer-tag-tool" aria-label={strings.generate} data-tool="producer-tag" data-capability="producer-tag" data-operation="generate" data-state={state} data-shipsite-manual-tasks="true">
       <form
         className="tag-board"
         onSubmit={(event) => {

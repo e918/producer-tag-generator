@@ -219,12 +219,12 @@ export function ProducerTagTool({ strings, showSample = true }: { strings: UiStr
         <fieldset className="tag-choice tag-style">
           <legend>{strings.styleLabel}</legend>
           <div className="tag-styles" role="radiogroup" aria-label={strings.styleLabel}>
+            <input type="hidden" data-tool-input="style" value={styleId} readOnly />
             {STYLE_KEYS.map((style) => (
               <label key={style.id} className={styleId === style.id ? "is-on" : undefined}>
                 <input
                   type="radio"
                   name={`${baseId}-style`}
-                  data-tool-input="style"
                   value={style.id}
                   checked={styleId === style.id}
                   onChange={() => setStyleId(style.id)}
